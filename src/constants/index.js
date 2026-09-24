@@ -79,11 +79,9 @@ const dockApps = [
   },
   {
     id: "vellum",
-    name: "Vellum", // Storybook project
+    name: "Vellum: Design System", // Storybook project
     icon: "storybook.svg",
     canOpen: true,
-    
-    
   },
   {
     id: "caseStudy",
@@ -497,10 +495,10 @@ const WORK_LOCATION = {
       ],
     },
 
-    // ▶ Project 4 Radi8 Redesign
+    // ▶ Project 4 mini-store
     {
       id: 8,
-      name: "Radi8 Redesign",
+      name: "mini-store",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-80 right-55",
@@ -508,58 +506,50 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "Radi8 Redesign.txt",
+          name: "mini-store.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 right-10",
           description: [
-            "Radi8 Redesign is a comprehensive overhaul of a Phoenix hot yoga studio's website, focusing on improving the booking flow and navigation while maintaining the studio's unique identity.",
-            "Radi8 Redesign focuses on creating a seamless user experience, enhancing the booking process, and ensuring that the website reflects the studio's brand identity. The redesign incorporates modern design principles, intuitive navigation, and responsive layouts to provide an optimal experience across devices.",
+            "mini-store is a state management library built from scratch, implementing a Redux/Zustand-style store with subscriptions, selectors, and middleware without relying on an existing library.",
+            "mini-store focuses on proving core state management concepts in code: concurrent-safe subscriptions via useSyncExternalStore, selector-based re-render bailout using Object.is and shallow equality, and a logger/thunk middleware pipeline. The accompanying demo visualizes these guarantees live — render counters and flash indicators show components only re-rendering when the state they actually subscribe to changes.",
           ],
         },
         {
           id: 2,
-          name: "Radi8 Redesign.com",
+          name: "mini-store.com",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://radi8-pitch-version.vercel.app/",
+          href: "https://mini-store-sand-five.vercel.app/",
           position: "top-20 left-10",
         },
         {
           id: 4,
-          name: "Radi8 Redesign.png",
+          name: "mini-store.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
           position: "top-52 left-80",
-          imageUrl: "/images/Radi8Redesign.png",
+          imageUrl: "/images/mini-store.png",
         },
         {
           id: 5,
-          name: "Radi8Redesign.github",
+          name: "mini-store.github",
           icon: "/images/plain.png",
           kind: "file",
           fileType: "fig",
-          href: "https://github.com/jeanrichardson610/radi8-pitch--version",
+          href: "https://github.com/jeanrichardson610/mini-store",
           position: "top-70 right-70",
-        },
-        {
-          id: 6,
-          name: "Radi8 Redesign Case Study.app",
-          icon: "/images/radi8_logo.png",
-          kind: "app",
-          action: "openCaseStudy2",
-          position: "top-30 left-50",
         },
       ],
     },
 
-    // ▶ Project 6 Keep It Katelin Photography
+    // ▶ Project 6 Three Worlds Dashboard
     {
       id: 9,
-      name: "Keep It Katelin Photography",
+      name: "Three Worlds Dashboard",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-40 right-5",
@@ -567,50 +557,42 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "Keep It Katelin Photography.txt",
+          name: "Three Worlds Dashboard.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "Keep It Katelin is an immersive photography portfolio built with Next.js, featuring cinematic gallery transitions, performance-optimized image loading, and mobile-first swipe interactions designed to showcase visual work without distraction.",
-            "The goal was simple: Let the photography speak—while the UI stays out of the way. This a frontend and UI/UX case study project focused on creating a seamless, visually engaging experience that highlights the art of photography through thoughtful design and smooth interactions.",
+            "hree Worlds is a multi-dashboard application that lets users switch between three fully-realized experiences — a banking dashboard, an anime discovery dashboard, and a weather dashboard — through a single animated sidebar shell.",
+            "Three Worlds focuses on proving that one shared architecture can hold genuinely different data domains without feeling generic: real API data throughout (AniList for anime, Open-Meteo and RainViewer for weather), a seeded deterministic generator standing in for banking data, and GSAP-driven FLIP transitions that carry shared elements smoothly between dashboards. Canvas-based weather particles react to real weather codes, and the banking view supports PDF statement generation alongside the standard dashboard features.",
           ],
         },
         {
           id: 2,
-          name: "KeepItKatelin.com",
+          name: "ThreeWorldsDashboard.com",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://www.keepitkatelin.com/",
+          href: "https://three-worlds.vercel.app/",
           position: "top-60 left-20",
         },
         {
           id: 4,
-          name: "KeepItKatelin.png",
+          name: "ThreeWorldsDashboard.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
           position: "top-15 right-30",
-          imageUrl: "/images/keepitkatelin.jpg",
+          imageUrl: "/images/three-worlds-dashboard.png",
         },
         {
           id: 5,
-          name: "Keep It Katelin.github",
+          name: "ThreeWorldsDashboard.github",
           icon: "/images/plain.png",
           kind: "file",
           fileType: "fig",
-          href: "https://github.com/jeanrichardson610/Keep-It-Katelin-Photography",
+          href: "https://github.com/jeanrichardson610/Three-Worlds",
           position: "top-60 right-20",
-        },
-        {
-          id: 6,
-          name: "Keep It Katelin Case Study.app",
-          icon: "/images/kik.png",
-          kind: "app",
-          action: "openCaseStudy",
-          position: "top-30 left-40",
         },
       ],
     },
