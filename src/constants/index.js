@@ -563,7 +563,7 @@ const WORK_LOCATION = {
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "hree Worlds is a multi-dashboard application that lets users switch between three fully-realized experiences — a banking dashboard, an anime discovery dashboard, and a weather dashboard — through a single animated sidebar shell.",
+            "Three Worlds is a multi-dashboard application that lets users switch between three fully-realized experiences — a banking dashboard, an anime discovery dashboard, and a weather dashboard — through a single animated sidebar shell.",
             "Three Worlds focuses on proving that one shared architecture can hold genuinely different data domains without feeling generic: real API data throughout (AniList for anime, Open-Meteo and RainViewer for weather), a seeded deterministic generator standing in for banking data, and GSAP-driven FLIP transitions that carry shared elements smoothly between dashboards. Canvas-based weather particles react to real weather codes, and the banking view supports PDF statement generation alongside the standard dashboard features.",
           ],
         },
