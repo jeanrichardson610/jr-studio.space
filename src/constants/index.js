@@ -79,7 +79,7 @@ const dockApps = [
   },
   {
     id: "vellum",
-    name: "Vellum: Design System", // Storybook project
+    name: "Vellum: Component System", // Storybook project
     icon: "storybook.svg",
     canOpen: true,
   },
@@ -131,24 +131,24 @@ const blogPosts = [
 
 const techStack = [
   {
+    category: "Design",
+    items: ["Figma", "Adobe Creative Suite", "Prototyping", "Wireframing", "Typography"],
+  },
+  {
     category: "Frontend",
     items: ["React.js", "Next.js", "TypeScript", "JavaScript"],
   },
   {
-    category: "Styling",
-    items: ["Tailwind CSS", "Shadcn UI", "Lucide"],
+    category: "Styling & Motion",
+    items: ["Tailwind CSS", "Shadcn UI", "GSAP", "Framer Motion", "AOS"],
   },
   {
     category: "Backend",
     items: ["REST APIs", "Strapi", "ElysiaJS"],
   },
   {
-    category: "Animations",
-    items: ["GSAP", "AOS", "Framer Motion"],
-  },
-  {
     category: "Tools",
-    items: ["Git", "GitHub", "Vercel", "Figma", "Adobe"],
+    items: ["Git", "GitHub", "Vercel", "Lucide"],
   },
 ];
 
@@ -341,105 +341,103 @@ const WORK_LOCATION = {
   icon: "/icons/work.svg",
   kind: "folder",
   children: [
-    // ▶ Project 1 Kanban Flow
+    // ▶ Project 1 UI/UX Case Studies
     {
       id: 5,
-      name: "Kanban Flow",
+      name: "UI/UX Case Studies",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-80 right-5",
-      windowPosition: "top-[15vh] right-18",
+      windowPosition: "top-[15vh] right-13",
       children: [
         {
           id: 1,
-          name: "Kanban Flow.txt",
+          name: "UI/UX Case Studies.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "Kanban Flow is a Trello-style project board built with Next.js + TypeScript + Tailwind CSS featuring drag-and-drop columns and cards, patch-based undo/redo, a command palette, cross-tab sync, and full keyboard-accessible interaction support for desktop, tablet, and mobile devices.",
-            "This project focuses on complex client-side state management, not just UI — including Immer-based undo/redo history, live drag-and-drop reconciled against that history without race conditions, and optimistic local persistence with automatic rollback on failure.",
+            "Radi8 Redesign is a UX overhaul of a real Phoenix hot yoga studio's website, identifying critical friction in the booking flow and information architecture and redesigning both around the studio's actual customer journey.",
+            "The redesign replaces a buried scheduling dropdown with a location-aware booking modal, restructures flat, unlabeled navigation into a clear hierarchy, and reworks details like the rating system to reflect the studio's specific identity — a heat gauge in place of generic stars — all while preserving what made the original site recognizable as theirs.",
+            "Keep It Katelin is a live, shipped photography portfolio built for a real client, designed around a gallery-first experience where the photography is the interface rather than a template wrapped around it.",
+            "Every decision serves one rule: the work speaks, the UI disappears. That meant a custom image preload/decode pipeline to kill flicker between galleries, velocity-based swipe gestures that feel native rather than web-like, and a dual-layer background crossfade — motion and performance choices made entirely in service of an uninterrupted viewing experience.",
           ],
         },
         {
           id: 2,
-          name: "Kanban Flow.com",
-          icon: "/images/safari.png",
-          kind: "file",
-          fileType: "url",
-          href: "https://kanban-flow-rho.vercel.app/",
+          name: "Radi8 Redesign Case Study.app",
+          icon: "/images/radi8_logo.png",
+          kind: "app",
+          action: "openCaseStudy2",
           position: "top-50 left-20",
         },
         {
           id: 4,
-          name: "Kanban Flow.png",
-          icon: "/images/image.png",
-          kind: "file",
-          fileType: "img",
+          name: "Keep It Katelin Case Study.app",
+          icon: "/images/kik.png",
+          kind: "app",
+          action: "openCaseStudy",
           position: "top-15 right-30",
-          imageUrl: "/images/KanbanFlow.png",
-        },
-        {
-          id: 5,
-          name: "Kanban Flow.github",
-          icon: "/images/plain.png",
-          kind: "file",
-          fileType: "fig",
-          href: "https://github.com/jeanrichardson610/kanban-flow",
-          position: "top-60 right-20",
         },
       ],
     },
 
-    // ▶ Project 2 mini-react
+    // ▶ Project 2 Vellum Component System
     {
       id: 6,
-      name: "mini-react",
+      name: "Vellum Component System",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-10 left-0", // icon position inside Finder
-      windowPosition: "top-[28vh] right-20",
+      windowPosition: "top-[28vh] right-10",
       children: [
         {
           id: 1,
-          name: "mini-react Project.txt",
+          name: "Vellum Component System.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "Mini-react is a lightweight React implementation designed for learning and experimentation.",
-            "This project is a tiny virtual DOM diffing engine, a fiber-style interruptible work loop, and a useState/useEffect implementation, built entirely from scratch in about 350 lines. Check package.json — there's exactly one dependency, and it's Vite. No react, no react-dom, no hidden import doing the real work underneath.",
-            "The goal of mini-react is to provide a clear, minimal example of how React works under the hood, making it easier to understand the core concepts and mechanics of React's rendering process.",
+            "Vellum is a token-driven React component system — 23 components built on Radix UI primitives, styled entirely through a single design-token file, and documented live in Storybook.",
+            "Every color, type scale, spacing, radius, and motion value lives in one token file, so changing a value once updates every component that uses it — including a live Token Playground for testing changes in real time. Each interactive component inherits correct keyboard navigation, focus trapping, and ARIA behavior from Radix, and Framer Motion and GSAP handle transitions and signature motion moments without touching the token layer.",
           ],
         },
         {
           id: 2,
-          name: "mini-react.com",
+          name: "Vellum Component System.com",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://mini-react-mu.vercel.app/",
-          position: "top-10 right-45",
+          href: "https://vellum-dusky-xi.vercel.app/",
+          position: "top-10 right-15",
         },
         {
           id: 4,
-          name: "mini-react.png",
+          name: "vellum-component-system.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
           position: "top-52 right-80",
-          imageUrl: "/images/mini-react.png",
+          imageUrl: "/images/vellum.png",
         },
         {
           id: 5,
-          name: "mini-react.github",
+          name: "vellum-component-system.github",
           icon: "/images/plain.png",
           kind: "file",
           fileType: "fig",
-          href: "https://github.com/jeanrichardson610/mini-react",
+          href: "https://github.com/jeanrichardson610/vellum",
           position: "top-65 right-30",
+        },
+        {
+          id: 6,
+          name: "Vellum Component System.app",
+          icon: "/images/storybook.svg",
+          kind: "app",
+          action: "openvellum",
+          position: "top-30 left-50",
         },
       ],
     },
@@ -495,52 +493,52 @@ const WORK_LOCATION = {
       ],
     },
 
-    // ▶ Project 4 mini-store
+    // ▶ Project 4 Formation: Onboarding Demo
     {
       id: 8,
-      name: "mini-store",
+      name: "Formation: Onboarding Demo",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-80 right-55",
-      windowPosition: "top-[48vh] right-55",
+      windowPosition: "top-[52vh] right-11",
       children: [
         {
           id: 1,
-          name: "mini-store.txt",
+          name: "formation.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 right-10",
           description: [
-            "mini-store is a state management library built from scratch, implementing a Redux/Zustand-style store with subscriptions, selectors, and middleware without relying on an existing library.",
-            "mini-store focuses on proving core state management concepts in code: concurrent-safe subscriptions via useSyncExternalStore, selector-based re-render bailout using Object.is and shallow equality, and a logger/thunk middleware pipeline. The accompanying demo visualizes these guarantees live — render counters and flash indicators show components only re-rendering when the state they actually subscribe to changes.",
+            "Formation is a multi-step onboarding flow built around a real question: what happens to a user who gets interrupted halfway through signing up? Every step is designed to survive a refresh, a closed tab, or a lost connection without losing their progress.",
+            "That meant designing resumable drafts that pick up exactly where someone left off, a progress indicator and step structure built around natural decision points rather than arbitrary form-field groupings, and validation that surfaces errors at the moment they're relevant instead of all at once at the end. Every step is fully keyboard-operable with managed focus on transitions, and sensitive fields are deliberately excluded from what gets saved — the flow remembers your progress, never your password.",
           ],
         },
         {
           id: 2,
-          name: "mini-store.com",
+          name: "formation.com",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://mini-store-sand-five.vercel.app/",
+          href: "https://formation-mocha.vercel.app/",
           position: "top-20 left-10",
         },
         {
           id: 4,
-          name: "mini-store.png",
+          name: "formation.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
           position: "top-52 left-80",
-          imageUrl: "/images/mini-store.png",
+          imageUrl: "/images/formation.png",
         },
         {
           id: 5,
-          name: "mini-store.github",
+          name: "formation.github",
           icon: "/images/plain.png",
           kind: "file",
           fileType: "fig",
-          href: "https://github.com/jeanrichardson610/mini-store",
+          href: "https://github.com/jeanrichardson610/formation",
           position: "top-70 right-70",
         },
       ],
@@ -553,7 +551,7 @@ const WORK_LOCATION = {
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-40 right-5",
-      windowPosition: "top-[55vh] right-10",
+      windowPosition: "top-[64vh] right-11",
       children: [
         {
           id: 1,
@@ -596,6 +594,32 @@ const WORK_LOCATION = {
         },
       ],
     },
+    // How To Use This Portfolio
+    {
+          id: 10,
+          name: "How To Use This Portfolio",
+          icon: "/images/folder.png",
+          kind: "folder",
+          fileType: "txt",
+          position: "top-55 left-10",
+          windowPosition: "top-[50vh] right-70",
+      children: [
+        {
+          id: 1,
+          name: "How To Use This Portfolio.txt",
+          icon: "/images/txt.png",
+          kind: "file",
+          fileType: "txt",
+          position: "top-5 left-10",
+          description: [
+            "Hello! Welcome to my portfolio. This is a fully interactive, MacOS-style experience built in React and TypeScript. You can click on the icons in the Dock to open different windows, explore my projects, read about me, and even listen to some music while you browse.",
+            "To navigate, you can use the Dock at the bottom of the screen to open windows, and the Finder window to explore my work. Each project folder contains a description and links to live demos or GitHub repositories. You can also download my resume from the Resume window.",
+            "Feel free to click around and explore! If you have any questions or want to get in touch, you can find my contact information in the Contact window. Enjoy your visit!",
+            "Fun fact! The moon symbol at the top right is the dark and light mode toggle. The background will change as well as fonts and window colors. You can also click on the music icon in the Dock and top right to open the music player and listen to some lofi music while you explore. You can also click on the trash icon in the Dock to see some fun images I've added there.",
+          ],
+        },
+      ]
+      }
   ],
 };
 
@@ -633,8 +657,8 @@ const ABOUT_LOCATION = {
       position: "top-18 left-50",
       subtitle: "Meet the Developer Behind the Code",
       description: [
-        "I'm Jean, a Frontend Developer & UI/UX Designer with a strong track record of building seamless, visually engaging, and highly functional web applications. Skilled in React and modern frontend technologies, with experience designing user-centric, scalable, and efficient interfaces that deliver measurable impact. ",
-        "Based in Phoenix, AZ, I care about performance, clarity, UX & UI experience whether it's reducing load times, solving annoying UX problems, or animating micro-interactions with GSAP or keeping it simple with CSS animations or AOS.",
+        "I'm Jean, a UI/UX Designer with a frontend development background — four-plus years designing user-centric, accessible interfaces, and increasingly building the products I design myself in React and TypeScript.",
+        "Based in Phoenix, AZ, I care about the whole path from problem to interface: untangling a confusing user flow, structuring information so it actually makes sense, and sweating the details — whether that's a GSAP micro-interaction or making sure a keyboard user can get through a form as easily as anyone else.",
         "Outside coding, I learn French with Duolingo and several grammar books. I find it helps my mind stay focused practicing pronunciation, comprehend what I'm hearing, and most importantly, being able to read a foreign language.",
       ],
     },
