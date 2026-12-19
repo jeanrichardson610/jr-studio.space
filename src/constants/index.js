@@ -132,7 +132,7 @@ const blogPosts = [
 const techStack = [
   {
     category: "Design",
-    items: ["Figma", "Adobe Creative Suite", "Prototyping", "Wireframing", "Typography"],
+    items: ["Figma", "Adobe Creative Suite"],
   },
   {
     category: "Frontend",
@@ -140,7 +140,7 @@ const techStack = [
   },
   {
     category: "Styling & Motion",
-    items: ["Tailwind CSS", "Shadcn UI", "GSAP", "Framer Motion", "AOS"],
+    items: ["Tailwind CSS", "Shadcn UI", "GSAP"],
   },
   {
     category: "Backend",
