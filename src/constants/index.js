@@ -600,7 +600,6 @@ const WORK_LOCATION = {
           name: "How To Use This Portfolio",
           icon: "/images/folder.png",
           kind: "folder",
-          fileType: "txt",
           position: "top-55 left-10",
           windowPosition: "top-[50vh] right-70",
       children: [
