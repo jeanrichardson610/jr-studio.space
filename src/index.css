@@ -826,3 +826,32 @@ body {
     }
   }
 }
+
+/* Figma Dock tile: use the uploaded logo without stretching its 2:3 shape. */
+#dock .dock-icon[data-app-id="figma"] {
+  display: grid;
+  place-items: center;
+  border-radius: 25%;
+  background: linear-gradient(145deg, #34343b, #15151a 72%);
+  border: 1px solid #ffffff26;
+  box-shadow: 0 3px 8px #0005, inset 0 1px 1px #ffffff29;
+}
+#dock .dock-icon[data-app-id="figma"] img {
+  width: 44%;
+  height: 68%;
+  object-fit: contain;
+}
+#dock .dock-icon:focus-visible {
+  outline: 2px solid #b6aaff;
+  outline-offset: 3px;
+}
+/* Retain every configured mobile app, including Figma, without clipping the Dock. */
+@media (max-width: 767px) {
+  #dock { scale: 1; }
+  #dock .dock-container { gap: 4px; padding: 6px; }
+  #dock .dock-icon {
+    --dock-size: clamp(28px, calc((100vw - 56px) / var(--dock-count, 8)), 56px);
+    width: var(--dock-size);
+    height: var(--dock-size);
+  }
+}

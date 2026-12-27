@@ -75,6 +75,9 @@ const WindowWrapper = (Component, windowKey, type = "window") => {
           el.dataset.prevRight = cs.right;
           el.dataset.prevBottom = cs.bottom;
         }
+        // Set the state after measuring the original window, so scoped maximized CSS
+        // cannot affect the saved restore dimensions.
+        el.dataset.maximized = 'true';
         // make it independent from parent constraints
         el.style.position = 'fixed';
         el.style.top = '0';
@@ -88,6 +91,7 @@ const WindowWrapper = (Component, windowKey, type = "window") => {
         // neutralize any translate from CSS (e.g., -translate-y-1/2)
         el.style.transform = 'none';
       } else {
+        el.dataset.maximized = 'false';
         // restore to previous size/position if saved
         if (el.dataset.prevTop) {
           // restore primary box metrics

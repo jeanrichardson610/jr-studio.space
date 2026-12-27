@@ -125,13 +125,16 @@ const Dock = () => {
 
   return (
     <section id="dock">
-      <div ref={dockRef} className="dock-container">
+      <div ref={dockRef} className="dock-container" style={{ "--dock-count": filteredDockApps.length }}>
         {filteredDockApps.map(({ id, name, icon, canOpen, action, link }) => (
           <div key={id} className="relative flex justify-center">
             <button
               type="button"
               className="dock-icon"
               aria-label={name}
+              data-app-id={id}
+              aria-controls={id === "figma" ? "figma" : undefined}
+              aria-expanded={id === "figma" ? windows.figma.isOpen : undefined}
               data-tooltip-id="dock-tooltip"
               data-tooltip-content={name}
               data-tooltip-delay-show={150}

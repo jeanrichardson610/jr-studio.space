@@ -78,6 +78,12 @@ const dockApps = [
     canOpen: true,
   },
   {
+    id: "figma",
+    name: "Figma",
+    icon: "figma-logo.webp",
+    canOpen: true,
+  },
+  {
     id: "vellum",
     name: "Vellum: Component System", // Storybook project
     icon: "storybook.svg",
@@ -796,6 +802,13 @@ const WINDOW_CONFIG = {
     data: null,
   },
   music: {
+    isOpen: false,
+    isMinimized: false,
+    isMaximized: false,
+    zIndex: INITIAL_Z_INDEX,
+    data: null,
+  },
+  figma: {
     isOpen: false,
     isMinimized: false,
     isMaximized: false,

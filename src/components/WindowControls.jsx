@@ -7,12 +7,12 @@ const WindowControls = ({target}) => {
 
   return (
     <div id='window-controls'>
-      <div className='close' onClick={() => closeWindow(target)}onTouchStart={(e) => {
+      <button type='button' className='close' aria-label='Close window' onClick={() => closeWindow(target)} onTouchStart={(e) => {
     e.preventDefault(); // prevent double "ghost" click
     closeWindow(target);
   }}/>
-      <div className='minimize' onClick={() => closeWindow(target)} />
-      <div className='maximize' onClick={() => toggleMaximizeWindow(target)} />
+      <button type='button' className='minimize' aria-label='Minimize window' onClick={() => closeWindow(target)} />
+      <button type='button' className='maximize' aria-label='Toggle full screen' onClick={() => toggleMaximizeWindow(target)} />
     </div>
   )
 }
