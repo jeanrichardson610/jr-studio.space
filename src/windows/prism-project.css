@@ -1,0 +1,17 @@
+#figma .prism-study-hero{background:#141722;border-color:#383d4e}
+#figma .prism-study-hero .nexus-eyebrow{color:#b6aaff}
+#figma .prism-study-hero .nexus-action:not(.nexus-primary){background:#252936;border-color:#51586c;color:#e8e4ff}
+#figma .prism-project .nexus-primary{background:#b6aaff;color:#141722;border-color:#b6aaff}
+#figma .prism-project .nexus-primary:hover{background:#e8e4ff}
+#figma .prism-section-intro{margin-bottom:14px}
+#figma .prism-evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+#figma .prism-evidence-grid figure{border:1px solid var(--fg-border);border-radius:11px;overflow:hidden;background:var(--fg-panel);min-width:0}
+#figma .prism-evidence-grid img{width:100%;height:auto;display:block}
+#figma .prism-evidence-grid figcaption{padding:10px 12px;font-size:11px;line-height:1.5;color:var(--fg-muted)}
+#figma .prism-live{display:flex;flex:1;flex-direction:column;min-height:0;min-width:0}
+#figma .prism-live-body{flex:1;min-height:0;min-width:0;overflow:auto;background:#10131c}
+#figma .prism-loading{padding:24px;text-align:center;color:#e0e2ec}
+#figma .prism-card-link{position:relative;z-index:1;display:inline-flex;gap:4px;align-items:center;color:var(--fg-accent);font-size:11px;font-weight:650;white-space:nowrap}
+#figma .prism-card-link:hover{text-decoration:underline}
+#figma .figma-project-card-button:has(.prism-card-link) .figma-card-footer{flex-wrap:wrap}
+@media(max-width:650px){#figma .prism-evidence-grid{grid-template-columns:1fr}}

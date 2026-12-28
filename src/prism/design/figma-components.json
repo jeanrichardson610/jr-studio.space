@@ -1,0 +1,1046 @@
+{
+  "fileKey": "YiB98dYtuD0b4X5N3GJkuu",
+  "officialCodeConnect": false,
+  "componentSets": [
+    {
+      "id": "5:35",
+      "name": "Prism / Button",
+      "description": "Use primary for one main action; secondary and ghost for supporting actions.",
+      "variants": [
+        {
+          "id": "5:5",
+          "name": "Style=Primary, State=Default",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:7",
+          "name": "Style=Primary, State=Hover",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:9",
+          "name": "Style=Primary, State=Pressed",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:11",
+          "name": "Style=Primary, State=Focus",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:13",
+          "name": "Style=Primary, State=Disabled",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:15",
+          "name": "Style=Secondary, State=Default",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:17",
+          "name": "Style=Secondary, State=Hover",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:19",
+          "name": "Style=Secondary, State=Pressed",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:21",
+          "name": "Style=Secondary, State=Focus",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:23",
+          "name": "Style=Secondary, State=Disabled",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:25",
+          "name": "Style=Ghost, State=Default",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:27",
+          "name": "Style=Ghost, State=Hover",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:29",
+          "name": "Style=Ghost, State=Pressed",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:31",
+          "name": "Style=Ghost, State=Focus",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "5:33",
+          "name": "Style=Ghost, State=Disabled",
+          "width": 152,
+          "height": 44
+        }
+      ],
+      "export": "Button",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "5:49",
+      "name": "Prism / Input",
+      "description": "Pair fields with persistent labels and actionable validation.",
+      "variants": [
+        {
+          "id": "5:39",
+          "name": "State=Default",
+          "width": 260,
+          "height": 44
+        },
+        {
+          "id": "5:41",
+          "name": "State=Focus",
+          "width": 260,
+          "height": 44
+        },
+        {
+          "id": "5:43",
+          "name": "State=Filled",
+          "width": 260,
+          "height": 44
+        },
+        {
+          "id": "5:45",
+          "name": "State=Error",
+          "width": 260,
+          "height": 44
+        },
+        {
+          "id": "5:47",
+          "name": "State=Disabled",
+          "width": 260,
+          "height": 44
+        }
+      ],
+      "export": "Input",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "5:61",
+      "name": "Prism / Badge",
+      "description": "Communicate status with readable labels, not color alone.",
+      "variants": [
+        {
+          "id": "5:53",
+          "name": "Tone=Neutral",
+          "width": 120,
+          "height": 28
+        },
+        {
+          "id": "5:55",
+          "name": "Tone=Success",
+          "width": 120,
+          "height": 28
+        },
+        {
+          "id": "5:57",
+          "name": "Tone=Warning",
+          "width": 120,
+          "height": 28
+        },
+        {
+          "id": "5:59",
+          "name": "Tone=Danger",
+          "width": 120,
+          "height": 28
+        }
+      ],
+      "export": "Badge",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "5:71",
+      "name": "Prism / Switch",
+      "description": "Toggle an immediate binary setting.",
+      "variants": [
+        {
+          "id": "5:65",
+          "name": "State=Off",
+          "width": 52,
+          "height": 28
+        },
+        {
+          "id": "5:67",
+          "name": "State=On",
+          "width": 52,
+          "height": 28
+        },
+        {
+          "id": "5:69",
+          "name": "State=Disabled",
+          "width": 52,
+          "height": 28
+        }
+      ],
+      "export": "Switch",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "5:81",
+      "name": "Prism / Checkbox",
+      "description": "Select multiple items or show a partial selection.",
+      "variants": [
+        {
+          "id": "5:75",
+          "name": "State=Unchecked",
+          "width": 28,
+          "height": 28
+        },
+        {
+          "id": "5:76",
+          "name": "State=Checked",
+          "width": 28,
+          "height": 28
+        },
+        {
+          "id": "5:78",
+          "name": "State=Mixed",
+          "width": 28,
+          "height": 28
+        },
+        {
+          "id": "5:80",
+          "name": "State=Disabled",
+          "width": 28,
+          "height": 28
+        }
+      ],
+      "export": "Checkbox",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "5:91",
+      "name": "Prism / Tab",
+      "description": "Navigate between related content views.",
+      "variants": [
+        {
+          "id": "5:85",
+          "name": "State=Default",
+          "width": 128,
+          "height": 40
+        },
+        {
+          "id": "5:87",
+          "name": "State=Active",
+          "width": 128,
+          "height": 40
+        },
+        {
+          "id": "5:89",
+          "name": "State=Disabled",
+          "width": 128,
+          "height": 40
+        }
+      ],
+      "export": "Tab",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "5:104",
+      "name": "Prism / Alert",
+      "description": "Explain what happened and what the user can do next.",
+      "variants": [
+        {
+          "id": "5:95",
+          "name": "Tone=Success",
+          "width": 320,
+          "height": 96
+        },
+        {
+          "id": "5:98",
+          "name": "Tone=Warning",
+          "width": 320,
+          "height": 96
+        },
+        {
+          "id": "5:101",
+          "name": "Tone=Danger",
+          "width": 320,
+          "height": 96
+        }
+      ],
+      "export": "Alert",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "5:116",
+      "name": "Prism / Project card",
+      "description": "Use for selectable project summaries; title and metadata are editable.",
+      "variants": [
+        {
+          "id": "5:108",
+          "name": "State=Default",
+          "width": 300,
+          "height": 148
+        },
+        {
+          "id": "5:112",
+          "name": "State=Selected",
+          "width": 300,
+          "height": 148
+        }
+      ],
+      "export": "ProjectCard",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "5:126",
+      "name": "Prism / Avatar",
+      "description": "Initials fallback for identity without a profile image.",
+      "variants": [
+        {
+          "id": "5:120",
+          "name": "Size=Small",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "id": "5:122",
+          "name": "Size=Medium",
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "5:124",
+          "name": "Size=Large",
+          "width": 52,
+          "height": 52
+        }
+      ],
+      "export": "Avatar",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "5:141",
+      "name": "Prism / Progress",
+      "description": "Represent a known render stage; use labelled percentages.",
+      "variants": [
+        {
+          "id": "5:130",
+          "name": "Stage=Queued",
+          "width": 280,
+          "height": 72
+        },
+        {
+          "id": "5:133",
+          "name": "Stage=Rendering",
+          "width": 280,
+          "height": 72
+        },
+        {
+          "id": "5:137",
+          "name": "Stage=Complete",
+          "width": 280,
+          "height": 72
+        }
+      ],
+      "export": "Progress",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "16:15",
+      "name": "Prism / Menu item",
+      "description": "One actionable option per row. Selected options include a text indicator.",
+      "variants": [
+        {
+          "id": "16:6",
+          "name": "State=Default",
+          "width": 280,
+          "height": 44
+        },
+        {
+          "id": "16:8",
+          "name": "State=Hover",
+          "width": 280,
+          "height": 44
+        },
+        {
+          "id": "16:10",
+          "name": "State=Selected",
+          "width": 280,
+          "height": 44
+        },
+        {
+          "id": "16:13",
+          "name": "State=Disabled",
+          "width": 280,
+          "height": 44
+        }
+      ],
+      "export": "MenuItem",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "16:34",
+      "name": "Prism / Accordion",
+      "description": "Use for optional detail. Keep headings concise; expanded content remains editable.",
+      "variants": [
+        {
+          "id": "16:19",
+          "name": "State=Collapsed",
+          "width": 360,
+          "height": 58
+        },
+        {
+          "id": "16:23",
+          "name": "State=Expanded",
+          "width": 360,
+          "height": 131
+        },
+        {
+          "id": "16:30",
+          "name": "State=Disabled",
+          "width": 360,
+          "height": 58
+        }
+      ],
+      "export": "Accordion",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "16:71",
+      "name": "Prism / Pagination",
+      "description": "Provide previous and next controls with a clearly marked current page.",
+      "variants": [
+        {
+          "id": "16:38",
+          "name": "Page=First",
+          "width": 408,
+          "height": 60
+        },
+        {
+          "id": "16:49",
+          "name": "Page=Middle",
+          "width": 408,
+          "height": 60
+        },
+        {
+          "id": "16:60",
+          "name": "Page=Last",
+          "width": 408,
+          "height": 60
+        }
+      ],
+      "export": "Pagination",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "16:85",
+      "name": "Prism / Breadcrumb",
+      "description": "Show hierarchy with link-like ancestors and a non-link current page.",
+      "variants": [
+        {
+          "id": "16:75",
+          "name": "Depth=Two",
+          "width": 400,
+          "height": 44
+        },
+        {
+          "id": "16:79",
+          "name": "Depth=Three",
+          "width": 400,
+          "height": 44
+        }
+      ],
+      "export": "Breadcrumb",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "16:110",
+      "name": "Prism / Segmented control",
+      "description": "Select exactly one view. Nested Prism tabs preserve the visual contract.",
+      "variants": [
+        {
+          "id": "16:89",
+          "name": "Selection=Grid",
+          "width": 356,
+          "height": 52
+        },
+        {
+          "id": "16:96",
+          "name": "Selection=List",
+          "width": 356,
+          "height": 52
+        },
+        {
+          "id": "16:103",
+          "name": "Selection=Compare",
+          "width": 356,
+          "height": 52
+        }
+      ],
+      "export": "SegmentedControl",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "17:61",
+      "name": "Prism / Select",
+      "description": "Choose a single value; use a persistent label and visible feedback. Open state reuses Menu item.",
+      "variants": [
+        {
+          "id": "17:17",
+          "name": "State=Default",
+          "width": 344,
+          "height": 100
+        },
+        {
+          "id": "17:23",
+          "name": "State=Hover",
+          "width": 344,
+          "height": 100
+        },
+        {
+          "id": "17:29",
+          "name": "State=Focus",
+          "width": 344,
+          "height": 100
+        },
+        {
+          "id": "17:35",
+          "name": "State=Open",
+          "width": 344,
+          "height": 266
+        },
+        {
+          "id": "17:49",
+          "name": "State=Error",
+          "width": 344,
+          "height": 100
+        },
+        {
+          "id": "17:55",
+          "name": "State=Disabled",
+          "width": 344,
+          "height": 100
+        }
+      ],
+      "export": "Select",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "17:90",
+      "name": "Prism / Text area",
+      "description": "Accept longer input. Provide a label, helper text and error feedback.",
+      "variants": [
+        {
+          "id": "17:65",
+          "name": "State=Default",
+          "width": 344,
+          "height": 184
+        },
+        {
+          "id": "17:70",
+          "name": "State=Filled",
+          "width": 344,
+          "height": 184
+        },
+        {
+          "id": "17:75",
+          "name": "State=Focus",
+          "width": 344,
+          "height": 184
+        },
+        {
+          "id": "17:80",
+          "name": "State=Error",
+          "width": 344,
+          "height": 184
+        },
+        {
+          "id": "17:85",
+          "name": "State=Disabled",
+          "width": 344,
+          "height": 184
+        }
+      ],
+      "export": "TextArea",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "17:115",
+      "name": "Prism / Radio",
+      "description": "Choose one option within a labelled group. The entire row is a 44 px target.",
+      "variants": [
+        {
+          "id": "17:94",
+          "name": "Selection=Off, State=Default",
+          "width": 228,
+          "height": 44
+        },
+        {
+          "id": "17:97",
+          "name": "Selection=On, State=Default",
+          "width": 228,
+          "height": 44
+        },
+        {
+          "id": "17:101",
+          "name": "Selection=Off, State=Focus",
+          "width": 228,
+          "height": 44
+        },
+        {
+          "id": "17:104",
+          "name": "Selection=On, State=Focus",
+          "width": 228,
+          "height": 44
+        },
+        {
+          "id": "17:108",
+          "name": "Selection=Off, State=Disabled",
+          "width": 228,
+          "height": 44
+        },
+        {
+          "id": "17:111",
+          "name": "Selection=On, State=Disabled",
+          "width": 228,
+          "height": 44
+        }
+      ],
+      "export": "Radio",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "17:200",
+      "name": "Prism / Slider",
+      "description": "Use for a bounded value. Label the value and make the interactive region at least 44 px high.",
+      "variants": [
+        {
+          "id": "17:119",
+          "name": "Position=25%, State=Default",
+          "width": 344,
+          "height": 76
+        },
+        {
+          "id": "17:128",
+          "name": "Position=25%, State=Focus",
+          "width": 344,
+          "height": 76
+        },
+        {
+          "id": "17:137",
+          "name": "Position=25%, State=Disabled",
+          "width": 344,
+          "height": 76
+        },
+        {
+          "id": "17:146",
+          "name": "Position=50%, State=Default",
+          "width": 344,
+          "height": 76
+        },
+        {
+          "id": "17:155",
+          "name": "Position=50%, State=Focus",
+          "width": 344,
+          "height": 76
+        },
+        {
+          "id": "17:164",
+          "name": "Position=50%, State=Disabled",
+          "width": 344,
+          "height": 76
+        },
+        {
+          "id": "17:173",
+          "name": "Position=75%, State=Default",
+          "width": 344,
+          "height": 76
+        },
+        {
+          "id": "17:182",
+          "name": "Position=75%, State=Focus",
+          "width": 344,
+          "height": 76
+        },
+        {
+          "id": "17:191",
+          "name": "Position=75%, State=Disabled",
+          "width": 344,
+          "height": 76
+        }
+      ],
+      "export": "Slider",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "17:216",
+      "name": "Prism / Search field",
+      "description": "Provide discoverable search and an explicit clear action for populated queries.",
+      "variants": [
+        {
+          "id": "17:204",
+          "name": "State=Default",
+          "width": 344,
+          "height": 44
+        },
+        {
+          "id": "17:207",
+          "name": "State=Focus",
+          "width": 344,
+          "height": 44
+        },
+        {
+          "id": "17:210",
+          "name": "State=Filled",
+          "width": 344,
+          "height": 44
+        },
+        {
+          "id": "17:213",
+          "name": "State=Disabled",
+          "width": 344,
+          "height": 44
+        }
+      ],
+      "export": "SearchField",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "17:240",
+      "name": "Prism / Upload zone",
+      "description": "Make drag-and-drop optional. Include a keyboard-accessible browse action and feedback.",
+      "variants": [
+        {
+          "id": "17:220",
+          "name": "State=Default",
+          "width": 344,
+          "height": 144
+        },
+        {
+          "id": "17:225",
+          "name": "State=Dragging",
+          "width": 344,
+          "height": 146
+        },
+        {
+          "id": "17:230",
+          "name": "State=Uploaded",
+          "width": 344,
+          "height": 144
+        },
+        {
+          "id": "17:235",
+          "name": "State=Error",
+          "width": 344,
+          "height": 144
+        }
+      ],
+      "export": "UploadZone",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "18:35",
+      "name": "Prism / Destructive button",
+      "description": "Use for irreversible actions after explicit confirmation. Keep danger labels specific.",
+      "variants": [
+        {
+          "id": "18:25",
+          "name": "State=Default",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "18:27",
+          "name": "State=Hover",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "18:29",
+          "name": "State=Pressed",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "18:31",
+          "name": "State=Focus",
+          "width": 152,
+          "height": 44
+        },
+        {
+          "id": "18:33",
+          "name": "State=Disabled",
+          "width": 152,
+          "height": 44
+        }
+      ],
+      "export": "DestructiveButton",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "18:43",
+      "name": "Prism / Tooltip",
+      "description": "Use for short supplemental context, not essential instructions. Keep it close to its trigger.",
+      "variants": [
+        {
+          "id": "18:39",
+          "name": "Content=Short",
+          "width": 236,
+          "height": 46
+        },
+        {
+          "id": "18:41",
+          "name": "Content=Long",
+          "width": 320,
+          "height": 46
+        }
+      ],
+      "export": "Tooltip",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "18:75",
+      "name": "Prism / Toast",
+      "description": "Confirm background actions without blocking work. Provide a dismiss action and a readable message.",
+      "variants": [
+        {
+          "id": "18:47",
+          "name": "Tone=Info",
+          "width": 424,
+          "height": 82
+        },
+        {
+          "id": "18:54",
+          "name": "Tone=Success",
+          "width": 424,
+          "height": 82
+        },
+        {
+          "id": "18:61",
+          "name": "Tone=Warning",
+          "width": 424,
+          "height": 82
+        },
+        {
+          "id": "18:68",
+          "name": "Tone=Danger",
+          "width": 424,
+          "height": 82
+        }
+      ],
+      "export": "Toast",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "18:95",
+      "name": "Prism / Dialog",
+      "description": "Use for focused decisions. Keep title, description, and explicit cancel/confirm actions.",
+      "variants": [
+        {
+          "id": "18:79",
+          "name": "Purpose=Standard",
+          "width": 464,
+          "height": 210
+        },
+        {
+          "id": "18:87",
+          "name": "Purpose=Destructive",
+          "width": 464,
+          "height": 210
+        }
+      ],
+      "export": "Dialog",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "18:136",
+      "name": "Prism / Skeleton",
+      "description": "Communicate initial loading through content-shaped placeholders; pair with live status in code.",
+      "variants": [
+        {
+          "id": "18:99",
+          "name": "Layout=Card",
+          "width": 328,
+          "height": 178
+        },
+        {
+          "id": "18:103",
+          "name": "Layout=List",
+          "width": 328,
+          "height": 190
+        },
+        {
+          "id": "18:119",
+          "name": "Layout=Table",
+          "width": 328,
+          "height": 134
+        }
+      ],
+      "export": "Skeleton",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "18:155",
+      "name": "Prism / Empty state",
+      "description": "Explain why content is absent and provide the next useful action.",
+      "variants": [
+        {
+          "id": "18:140",
+          "name": "Reason=No items",
+          "width": 368,
+          "height": 188
+        },
+        {
+          "id": "18:145",
+          "name": "Reason=No results",
+          "width": 368,
+          "height": 188
+        },
+        {
+          "id": "18:150",
+          "name": "Reason=Error",
+          "width": 368,
+          "height": 188
+        }
+      ],
+      "export": "EmptyState",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "18:213",
+      "name": "Prism / Data table row",
+      "description": "Compose tabular data with consistent columns, row selection, status text, and explicit actions.",
+      "variants": [
+        {
+          "id": "18:159",
+          "name": "State=Header",
+          "width": 748,
+          "height": 60
+        },
+        {
+          "id": "18:168",
+          "name": "State=Default",
+          "width": 748,
+          "height": 60
+        },
+        {
+          "id": "18:179",
+          "name": "State=Hover",
+          "width": 748,
+          "height": 60
+        },
+        {
+          "id": "18:190",
+          "name": "State=Selected",
+          "width": 748,
+          "height": 60
+        },
+        {
+          "id": "18:202",
+          "name": "State=Disabled",
+          "width": 748,
+          "height": 60
+        }
+      ],
+      "export": "DataTableRow",
+      "module": "src/prism/prism/components.tsx"
+    },
+    {
+      "id": "45:45",
+      "name": "Spatia / Queue job",
+      "description": "Product-specific responsive pattern. Wide layouts keep status and progress in adjacent regions; compact layouts stack job information and progress. Stage uses linked Prism Badge and Progress instances.",
+      "variants": [
+        {
+          "id": "45:3",
+          "name": "Layout=Wide, Stage=Rendering",
+          "width": 680,
+          "height": 106
+        },
+        {
+          "id": "45:14",
+          "name": "Layout=Wide, Stage=Queued",
+          "width": 680,
+          "height": 106
+        },
+        {
+          "id": "45:24",
+          "name": "Layout=Compact, Stage=Rendering",
+          "width": 358,
+          "height": 150
+        },
+        {
+          "id": "45:35",
+          "name": "Layout=Compact, Stage=Queued",
+          "width": 358,
+          "height": 150
+        }
+      ],
+      "export": "QueueJob",
+      "module": "src/prism/spatia/patterns.tsx"
+    },
+    {
+      "id": "45:54",
+      "name": "Spatia / Metric tile",
+      "description": "Product-specific responsive KPI pattern. Regular density emphasizes the value; compact density uses concise labels and supporting detail. Text properties keep sample data editable.",
+      "variants": [
+        {
+          "id": "45:46",
+          "name": "Density=Regular",
+          "width": 260,
+          "height": 126
+        },
+        {
+          "id": "45:50",
+          "name": "Density=Compact",
+          "width": 114,
+          "height": 88
+        }
+      ],
+      "export": "MetricTile",
+      "module": "src/prism/spatia/patterns.tsx"
+    }
+  ],
+  "screens": [
+    {
+      "name": "desktop / queue",
+      "id": "46:16"
+    },
+    {
+      "name": "desktop / configure",
+      "id": "46:121"
+    },
+    {
+      "name": "desktop / queued",
+      "id": "46:217"
+    },
+    {
+      "name": "tablet / configure",
+      "id": "47:250"
+    },
+    {
+      "name": "mobile / queue",
+      "id": "47:436"
+    },
+    {
+      "name": "mobile / configure",
+      "id": "47:520"
+    }
+  ]
+}

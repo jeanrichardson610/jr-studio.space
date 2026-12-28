@@ -1,0 +1,51 @@
+@font-face{font-family:"Inter Variable";src:url("/images/figma-projects/prism/inter-latin.woff2") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+.prism-app{container:prism / inline-size;min-width:0;min-height:100%;box-sizing:border-box;isolation:isolate;text-align:left}
+.prism-app *, .prism-app *::before,.prism-app *::after{box-sizing:border-box}
+.prism-app .workspace{min-height:100%;width:100%}
+.prism-app .workspace-main{height:auto;overflow:visible}
+.prism-app .sidebar{height:auto;min-height:580px;align-self:stretch;position:relative}
+.prism-app :is(button,a,input,textarea,select,summary):focus-visible{outline:2px solid var(--prism-focus-ring)!important;outline-offset:2px!important}
+.prism-app .p-dialog{position:fixed;margin:auto;max-width:min(440px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;overflow-wrap:anywhere}
+.prism-app .p-dialog p+p{margin-top:12px}
+.prism-app .plan-field{grid-column:1/-1;min-width:0;display:grid;gap:8px}
+.prism-app .plan-field>label{font:var(--prism-type-label-m)}
+.prism-app .plan-upload{border:1px dashed var(--prism-border-default);padding:12px;border-radius:var(--prism-radius-md);display:grid;gap:10px;overflow-wrap:anywhere}
+.prism-app .plan-upload input{max-width:100%;color:var(--prism-text-primary);font:var(--prism-type-body-s)}
+.prism-app .plan-actions,.prism-app .demo-actions{display:flex;flex-wrap:wrap;gap:8px}
+.prism-app .lib-brand{border:none;padding:0;background:none;color:inherit;cursor:pointer}
+.prism-app .p-progress{min-width:0;max-width:100%}
+.prism-app .p-project,.prism-app .p-alert,.prism-app .p-dialog{overflow-wrap:anywhere}
+.prism-app .lib-card{min-width:0}
+@container prism (max-width:639px){
+ .prism-app .form-fields{padding-right:0;gap:16px}
+ .prism-app .form-fields>div{order:initial}
+ .prism-app .form-actions{display:grid;grid-template-columns:1fr 1fr}
+ .prism-app .job-info .p-badge{min-width:0}
+ .prism-app .page-header{min-width:0}
+ .prism-app .metric-description{overflow-wrap:anywhere}
+}
+.prism-app{flex:1}
+.prism-app .lib-header>div{min-width:0;flex-wrap:wrap;justify-content:flex-end}
+.prism-app .lib-card :is(table,pre){max-width:100%}
+.prism-app .lib-card{overflow-wrap:anywhere}
+.prism-app .p-input{max-width:100%}
+@container prism (max-width:400px){
+ .prism-app .lib-header{height:auto;min-height:76px;gap:8px}
+ .prism-app .lib-header>div{gap:4px}
+ .prism-app .lib-stats{flex-wrap:wrap}
+ .prism-app .lib-main{min-width:0}
+ .prism-app .type-row{grid-template-columns:minmax(0,1fr);gap:4px}
+}
+.prism-app .plan-field,.prism-app .plan-upload{grid-template-columns:minmax(0,1fr);min-width:0}
+.prism-app .plan-upload input{width:100%;min-width:0}
+.prism-app .plan-actions>*{min-width:0}
+.prism-app .p-upload{grid-template-columns:minmax(0,1fr);min-width:0}
+.prism-app .p-upload input{width:100%;min-width:0}
+@container prism (max-width:639px){
+ .prism-app .p-tooltip{width:100%;min-width:0}
+ .prism-app .p-tooltip [role=tooltip]{display:none;position:static;max-width:100%;width:auto;margin-top:8px}
+ .prism-app .p-tooltip:hover [role=tooltip],.prism-app .p-tooltip:focus-within [role=tooltip]{display:block}
+}
+
+.prism-app .p-breadcrumb{background:transparent;backdrop-filter:none;padding:0;justify-content:flex-start;min-height:44px;user-select:auto}
+.prism-app .lib-intro h1:focus{outline:none}

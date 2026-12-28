@@ -7,6 +7,7 @@ import useWindowStore from "#store/window";
 import "./figma.css";
 import NexusProject from "./NexusProject";
 import SynapseProject from "./SynapseProject";
+import PrismProject from "./PrismProject";
 
 const ALL = "All files";
 const categories = [...new Set(figmaProjects.map((project) => project.category))];
@@ -33,6 +34,7 @@ function ProjectCard({ project, onSelect }) {
         </ul>
         <div className="figma-card-footer">
           <span className="figma-file-kind"><img src="/images/figma-logo.webp" alt="" /> {project.caseStudy ? "Product case study" : "Figma design file"}</span>
+          {project.id === "prism" && <a className="prism-card-link" href={project.url} target="_blank" rel="noopener noreferrer">Figma file <ArrowUpRight size={13} aria-hidden="true" /></a>}
           {project.caseStudy ? (
             <button type="button" className="nexus-card-open" onClick={() => onSelect(project)} aria-label={`View ${project.title} case study`}>View case study <ArrowUpRight size={13} aria-hidden="true" /></button>
           ) : (
@@ -42,7 +44,7 @@ function ProjectCard({ project, onSelect }) {
       </div>
     </>
   );
-  // Keep original external design-file behavior for Prism and future file-only projects.
+  // Preserve direct links for future file-only projects.
   return project.caseStudy ? (
     <article className="figma-project-card figma-project-card-button">
       {content}
@@ -87,7 +89,9 @@ function Figma() {
       </div>
 
       {activeProject ? (
-        activeProject.id === "synapse" ? (
+        activeProject.id === "prism" ? (
+          <PrismProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
+        ) : activeProject.id === "synapse" ? (
           <SynapseProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
         ) : (
           <NexusProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />

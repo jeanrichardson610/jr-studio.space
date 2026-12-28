@@ -1,0 +1,4 @@
+import {Badge,Progress} from '../prism/components';
+import type {Job} from './model';
+export function QueueJob({job}:{job:Job}){return <article className="queue-job"><div className="job-info"><div className="job-copy"><h3>{job.name}</h3><p>{job.description}</p></div><Badge tone={job.stage==='Rendering'?'warning':'neutral'}>{job.stage}</Badge></div><Progress stage={job.stage} value={job.progress}/></article>;}
+export function MetricTile({label,compactLabel,value,description,compactDescription}:{label:string;compactLabel?:string;value:string;description:string;compactDescription?:string}){return <div className="metric-tile"><span className="metric-label"><span className="wide-copy">{label}</span><span className="compact-copy">{compactLabel||label}</span></span><strong>{value}</strong><span className="metric-description"><span className="wide-copy">{description}</span><span className="compact-copy">{compactDescription||description}</span></span></div>;}

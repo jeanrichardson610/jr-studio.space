@@ -1,0 +1,122 @@
+/* Generated from design/figma-tokens.json. Do not edit by hand. */
+.prism-app {
+  --prism-neutral-0: #ffffff;
+  --prism-neutral-50: #f8f8fc;
+  --prism-neutral-100: #f0f1f7;
+  --prism-neutral-200: #e0e2ec;
+  --prism-neutral-300: #c3c7d5;
+  --prism-neutral-400: #9da3b7;
+  --prism-neutral-500: #73798e;
+  --prism-neutral-600: #51586c;
+  --prism-neutral-700: #383d4e;
+  --prism-neutral-800: #252936;
+  --prism-neutral-850: #1c202c;
+  --prism-neutral-900: #141722;
+  --prism-neutral-950: #10131c;
+  --prism-violet-100: #e8e4ff;
+  --prism-violet-300: #b6aaff;
+  --prism-violet-400: #9a8cff;
+  --prism-violet-500: #8275f5;
+  --prism-violet-600: #6655dd;
+  --prism-violet-700: #5140c2;
+  --prism-mint-100: #d6f7ed;
+  --prism-mint-400: #40d9b4;
+  --prism-mint-700: #14765f;
+  --prism-amber-100: #fff0d6;
+  --prism-amber-400: #eeb86d;
+  --prism-amber-700: #925614;
+  --prism-rose-100: #ffe4e9;
+  --prism-rose-400: #fa8ca0;
+  --prism-rose-700: #b43250;
+}
+.prism-app, .prism-app[data-prism-theme="light"] {
+  --prism-surface-canvas: var(--prism-neutral-50);
+  --prism-surface-panel: var(--prism-neutral-0);
+  --prism-surface-subtle: var(--prism-neutral-100);
+  --prism-text-primary: var(--prism-neutral-950);
+  --prism-text-secondary: var(--prism-neutral-600);
+  --prism-text-disabled: var(--prism-neutral-500);
+  --prism-border-default: var(--prism-neutral-200);
+  --prism-border-strong: var(--prism-neutral-500);
+  --prism-action-primary: var(--prism-violet-700);
+  --prism-action-hover: var(--prism-violet-600);
+  --prism-action-pressed: var(--prism-violet-700);
+  --prism-action-on-primary: var(--prism-neutral-0);
+  --prism-action-subtle: var(--prism-violet-100);
+  --prism-action-text: var(--prism-violet-700);
+  --prism-status-success: var(--prism-mint-700);
+  --prism-status-success-bg: var(--prism-mint-100);
+  --prism-status-warning: var(--prism-amber-700);
+  --prism-status-warning-bg: var(--prism-amber-100);
+  --prism-status-danger: var(--prism-rose-700);
+  --prism-status-danger-bg: var(--prism-rose-100);
+  --prism-focus-ring: var(--prism-violet-600);
+}
+.prism-app[data-prism-theme="dark"] {
+  --prism-surface-canvas: var(--prism-neutral-950);
+  --prism-surface-panel: var(--prism-neutral-850);
+  --prism-surface-subtle: var(--prism-neutral-800);
+  --prism-text-primary: var(--prism-neutral-0);
+  --prism-text-secondary: var(--prism-neutral-400);
+  --prism-text-disabled: var(--prism-neutral-500);
+  --prism-border-default: var(--prism-neutral-700);
+  --prism-border-strong: var(--prism-neutral-500);
+  --prism-action-primary: var(--prism-violet-300);
+  --prism-action-hover: var(--prism-violet-400);
+  --prism-action-pressed: var(--prism-violet-500);
+  --prism-action-on-primary: var(--prism-neutral-950);
+  --prism-action-subtle: var(--prism-neutral-800);
+  --prism-action-text: var(--prism-violet-300);
+  --prism-status-success: var(--prism-mint-400);
+  --prism-status-success-bg: var(--prism-neutral-800);
+  --prism-status-warning: var(--prism-amber-400);
+  --prism-status-warning-bg: var(--prism-neutral-800);
+  --prism-status-danger: var(--prism-rose-400);
+  --prism-status-danger-bg: var(--prism-neutral-800);
+  --prism-focus-ring: var(--prism-violet-300);
+}
+.prism-app {
+  --prism-space-0: 0px;
+  --prism-space-1: 4px;
+  --prism-space-2: 8px;
+  --prism-space-3: 12px;
+  --prism-space-4: 16px;
+  --prism-space-5: 20px;
+  --prism-space-6: 24px;
+  --prism-space-8: 32px;
+  --prism-space-10: 40px;
+  --prism-space-12: 48px;
+  --prism-space-16: 64px;
+  --prism-radius-sm: 4px;
+  --prism-radius-md: 8px;
+  --prism-radius-lg: 12px;
+  --prism-radius-xl: 20px;
+  --prism-radius-pill: 999px;
+  --prism-size-control-sm: 32px;
+  --prism-size-control-md: 44px;
+  --prism-size-control-lg: 52px;
+}
+.prism-app {
+  --prism-type-display-xl: 700 64px/72px "Inter Variable", Arial, sans-serif;
+  --prism-tracking-display-xl: -1px;
+  --prism-type-display-l: 700 48px/56px "Inter Variable", Arial, sans-serif;
+  --prism-tracking-display-l: -1px;
+  --prism-type-heading-h1: 700 36px/44px "Inter Variable", Arial, sans-serif;
+  --prism-tracking-heading-h1: -1px;
+  --prism-type-heading-h2: 600 28px/36px "Inter Variable", Arial, sans-serif;
+  --prism-tracking-heading-h2: 0px;
+  --prism-type-heading-h3: 600 22px/30px "Inter Variable", Arial, sans-serif;
+  --prism-tracking-heading-h3: 0px;
+  --prism-type-body-l: 400 18px/28px "Inter Variable", Arial, sans-serif;
+  --prism-tracking-body-l: 0px;
+  --prism-type-body-m: 400 16px/24px "Inter Variable", Arial, sans-serif;
+  --prism-tracking-body-m: 0px;
+  --prism-type-body-s: 400 14px/20px "Inter Variable", Arial, sans-serif;
+  --prism-tracking-body-s: 0px;
+  --prism-type-label-m: 600 14px/20px "Inter Variable", Arial, sans-serif;
+  --prism-tracking-label-m: 0px;
+  --prism-type-label-s: 500 12px/16px "Inter Variable", Arial, sans-serif;
+  --prism-tracking-label-s: 0px;
+  --prism-elevation-raised: 0px 4px 12px 0px rgb(0 0 0 / 13%);
+  --prism-elevation-overlay: 0px 12px 32px 0px rgb(0 0 0 / 22%);
+}

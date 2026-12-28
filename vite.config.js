@@ -20,7 +20,7 @@ export default defineConfig({
   
   build: {
     rollupOptions: {
-      input: { main: resolve(dirname(fileURLToPath(import.meta.url)), "index.html"), synapse: resolve(dirname(fileURLToPath(import.meta.url)), "synapse.html") },
+      input: { main: resolve(dirname(fileURLToPath(import.meta.url)), "index.html"), synapse: resolve(dirname(fileURLToPath(import.meta.url)), "synapse.html"), prism: resolve(dirname(fileURLToPath(import.meta.url)), "prism.html") },
     },
   },
   server: {
