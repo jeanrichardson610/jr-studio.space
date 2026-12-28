@@ -6,6 +6,7 @@ import WindowWrapper from "#hoc/WindowWrapper";
 import useWindowStore from "#store/window";
 import "./figma.css";
 import NexusProject from "./NexusProject";
+import SynapseProject from "./SynapseProject";
 
 const ALL = "All files";
 const categories = [...new Set(figmaProjects.map((project) => project.category))];
@@ -86,7 +87,11 @@ function Figma() {
       </div>
 
       {activeProject ? (
-        <NexusProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
+        activeProject.id === "synapse" ? (
+          <SynapseProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
+        ) : (
+          <NexusProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
+        )
       ) : (
       <div className="figma-workspace">
         <aside className="figma-rail" aria-label="Project categories">

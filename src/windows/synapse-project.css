@@ -1,0 +1,14 @@
+#figma .synapse-study-hero{background:#101c19;border-color:#34463f;color:#f1f5eb}
+#figma .synapse-study-hero .nexus-eyebrow{color:#bfd4ff}
+#figma .synapse-study-hero h3{font-family:'Relay Space',Georama,sans-serif;color:#c4f36c;letter-spacing:-.055em}
+#figma .synapse-study-hero .nexus-lead,#figma .synapse-study-hero figcaption{color:#a9b8a8}
+#figma .synapse-study-hero .nexus-action{background:#22332e;color:#f1f5eb;border-color:#778d7d}
+#figma .synapse-study-hero .nexus-primary,#figma .synapse-project .nexus-finale .nexus-primary{background:#c4f36c;color:#132519;border-color:#c4f36c}
+#figma .synapse-study-gallery{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.35fr);gap:12px;align-items:start}
+#figma .synapse-study-gallery figure{min-width:0;border-radius:10px;overflow:hidden;border:1px solid var(--fg-border);background:var(--fg-panel)}
+#figma .synapse-study-gallery img{width:100%;display:block;height:auto}
+#figma .synapse-study-gallery figcaption{font-size:11px;color:var(--fg-muted);padding:10px}
+#figma .synapse-loading{padding:24px;color:var(--fg-muted)}
+#figma .synapse-live .sy-container{flex:1;min-height:0}
+#figma .synapse-live .sy-btn:focus-visible{outline-color:var(--border-focus)}
+@media(max-width:700px){#figma .synapse-study-gallery{grid-template-columns:1fr}#figma .synapse-study-gallery figure:last-child{width:min(100%,330px);margin:auto}}

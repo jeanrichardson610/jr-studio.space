@@ -25,4 +25,18 @@ export const figmaProjects = [
     caseStudy: true,
     tags: ["4 demo roles", "Responsive UI", "React demo"],
   },
+  {
+    id: "synapse",
+    title: "Synapse",
+    subtitle: "AI workspace · Evidence-aware knowledge work",
+    category: "Product design",
+    description: "From thought to trusted outcome: cited AI conversations, editable artifacts, visual thinking and human-approved agent workflows.",
+    image: "/images/figma-projects/synapse/conversation.png",
+    imageAlt: "Synapse AI workspace with cited conversation and evidence context in Ink theme.",
+    url: "https://www.figma.com/design/kM5mH0HWczNCTLKpRBUuiz/Synapse?node-id=58-2",
+    prototype: "https://www.figma.com/proto/kM5mH0HWczNCTLKpRBUuiz/Synapse?node-id=47-4775",
+    demo: "/synapse.html",
+    caseStudy: true,
+    tags: ["90 design frames", "Relay system", "React demo"],
+  },
 ];
