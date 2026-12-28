@@ -5,18 +5,14 @@ import { figmaProjects } from "../constants/figmaProjects";
 import WindowWrapper from "#hoc/WindowWrapper";
 import useWindowStore from "#store/window";
 import "./figma.css";
+import NexusProject from "./NexusProject";
 
 const ALL = "All files";
 const categories = [...new Set(figmaProjects.map((project) => project.category))];
 
-function ProjectCard({ project }) {
-  return (
-    <a
-      className="figma-project-card"
-      href={project.url}
-      target="_blank"
-      rel="noopener noreferrer"
-    >
+function ProjectCard({ project, onSelect }) {
+  const content = (
+    <>
       <div className="figma-project-image">
         <img src={project.image} alt={project.imageAlt} loading="lazy" />
       </div>
@@ -35,10 +31,24 @@ function ProjectCard({ project }) {
           {project.tags.map((tag) => <li key={tag}>{tag}</li>)}
         </ul>
         <div className="figma-card-footer">
-          <span className="figma-file-kind"><img src="/images/figma-logo.webp" alt="" /> Figma design file</span>
-          <span>Open in Figma <span className="sr-only">(opens in a new tab)</span><ArrowUpRight size={13} aria-hidden="true" /></span>
+          <span className="figma-file-kind"><img src="/images/figma-logo.webp" alt="" /> {project.caseStudy ? "Product case study" : "Figma design file"}</span>
+          {project.caseStudy ? (
+            <button type="button" className="nexus-card-open" onClick={() => onSelect(project)} aria-label={`View ${project.title} case study`}>View case study <ArrowUpRight size={13} aria-hidden="true" /></button>
+          ) : (
+            <span>Open in Figma <span className="sr-only">(opens in a new tab)</span><ArrowUpRight size={13} aria-hidden="true" /></span>
+          )}
         </div>
       </div>
+    </>
+  );
+  // Keep original external design-file behavior for Prism and future file-only projects.
+  return project.caseStudy ? (
+    <article className="figma-project-card figma-project-card-button">
+      {content}
+    </article>
+  ) : (
+    <a className="figma-project-card" href={project.url} target="_blank" rel="noopener noreferrer">
+      {content}
     </a>
   );
 }
@@ -46,12 +56,13 @@ function ProjectCard({ project }) {
 function Figma() {
   const [category, setCategory] = useState(ALL);
   const [query, setQuery] = useState("");
+  const [activeProject, setActiveProject] = useState(null);
   const headingRef = useRef(null);
   const isOpen = useWindowStore((state) => state.windows.figma.isOpen);
 
   useEffect(() => {
-    if (isOpen) headingRef.current?.focus({ preventScroll: true });
-  }, [isOpen]);
+    if (isOpen && !activeProject) headingRef.current?.focus({ preventScroll: true });
+  }, [isOpen, activeProject]);
 
   const term = query.trim().toLowerCase();
   const filtered = figmaProjects.filter((project) => {
@@ -74,6 +85,9 @@ function Figma() {
         <span className="figma-window-label">JR Studio</span>
       </div>
 
+      {activeProject ? (
+        <NexusProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
+      ) : (
       <div className="figma-workspace">
         <aside className="figma-rail" aria-label="Project categories">
           <div className="figma-brand">
@@ -132,7 +146,7 @@ function Figma() {
 
           {filtered.length > 0 ? (
             <div className="figma-project-grid">
-              {filtered.map((project) => <ProjectCard key={project.id} project={project} />)}
+              {filtered.map((project) => <ProjectCard key={project.id} project={project} onSelect={setActiveProject} />)}
             </div>
           ) : (
             <div className="figma-empty">
@@ -144,6 +158,7 @@ function Figma() {
           )}
         </div>
       </div>
+      )}
     </div>
   );
 }
