@@ -1,0 +1,12 @@
+#figma .vector-study-hero{background:#090d12;border-color:#293746;color:#e9eef4}
+#figma .vector-study-hero .nexus-eyebrow{color:#00d8ff}
+#figma .vector-study-hero .nexus-lead{color:#a9bacb}
+#figma .vector-study-hero .nexus-action{background:#151d27;color:#e9eef4;border-color:#65798b}
+#figma .vector-study-hero .nexus-primary{background:#00d8ff;color:#090d12;border-color:#00d8ff}
+#figma .vector-study-hero .nexus-primary:hover{background:#5ae9ff}
+#figma .vector-study-hero .nexus-hero-figure img{border-color:#293746}
+#figma .vector-evidence{display:grid;gap:13px;margin:16px 0}
+#figma .vector-evidence figure{margin:0;background:var(--fg-panel);border:1px solid var(--fg-border);border-radius:10px;overflow:hidden}
+#figma .vector-evidence img{display:block;width:100%;height:auto;background:#090d12}
+#figma .vector-evidence figcaption{padding:10px 12px;color:var(--fg-muted);font-size:11px;line-height:1.5}
+#figma .vector-live-frame{background:#090d12;min-height:0}

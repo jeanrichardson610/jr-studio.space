@@ -10,6 +10,7 @@ import SynapseProject from "./SynapseProject";
 import PrismProject from "./PrismProject";
 import AuraProject from "./AuraProject";
 import FormaProject from "./FormaProject";
+import VectorProject from "./VectorProject";
 
 const ALL = "All files";
 const categories = [...new Set(figmaProjects.map((project) => project.category))];
@@ -99,6 +100,8 @@ function Figma() {
           <AuraProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
         ) : activeProject.id === "forma" ? (
           <FormaProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
+        ) : activeProject.id === "vector" ? (
+          <VectorProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
         ) : (
           <NexusProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
         )

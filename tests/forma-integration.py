@@ -23,9 +23,9 @@ with sync_playwright() as pw:
     def capture(name):
         page.evaluate("document.fonts.ready");page.screenshot(path=str(OUT/(name+".png")))
     open_gallery()
-    for title in ["Prism Design System","NEXUS","Synapse","Aura","FORMA"]:
+    for title in ["Prism Design System","NEXUS","Synapse","Aura","FORMA","VECTOR"]:
         expect(page.get_by_role("heading",name=title,exact=True)).to_be_visible()
-    expect(page.get_by_role("button",name="All files 5",exact=False)).to_be_visible()
+    expect(page.get_by_role("button",name="All files 6",exact=False)).to_be_visible()
     page.get_by_role("searchbox",name="Search design files").fill("forma")
     expect(page.locator(".figma-project-card")).to_have_count(1)
     capture("gallery-search")
@@ -35,7 +35,7 @@ with sync_playwright() as pw:
         btn("View "+project+" case study").click()
         expect(btn("Live experience")).to_be_visible()
         btn("All projects").click()
-    print("PASS 5 project cards, gallery search and original 4 case-study destinations")
+    print("PASS 6 project cards, gallery search and original 4 case-study destinations")
     btn("View FORMA case study").click()
     expect(page.get_by_role("heading",name="FORMA",exact=True)).to_be_visible()
     expect(page.get_by_text("Spaces worth living in.",exact=True)).to_be_visible()

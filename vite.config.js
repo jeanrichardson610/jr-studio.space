@@ -20,7 +20,7 @@ export default defineConfig({
   
   build: {
     rollupOptions: {
-      input: { main: resolve(dirname(fileURLToPath(import.meta.url)), "index.html"), synapse: resolve(dirname(fileURLToPath(import.meta.url)), "synapse.html"), prism: resolve(dirname(fileURLToPath(import.meta.url)), "prism.html"), aura: resolve(dirname(fileURLToPath(import.meta.url)), "aura.html") },
+      input: { main: resolve(dirname(fileURLToPath(import.meta.url)), "index.html"), synapse: resolve(dirname(fileURLToPath(import.meta.url)), "synapse.html"), prism: resolve(dirname(fileURLToPath(import.meta.url)), "prism.html"), aura: resolve(dirname(fileURLToPath(import.meta.url)), "aura.html"), vector: resolve(dirname(fileURLToPath(import.meta.url)), "vector.html") },
     },
   },
   server: {
