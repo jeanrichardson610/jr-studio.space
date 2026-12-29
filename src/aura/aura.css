@@ -1,0 +1,212 @@
+/* Aura semantic roles derived from Figma's light/dark variables. Scope all
+   styling to the app so JR Studio's desktop navigation and other projects
+   retain their original styles. Reuse the existing licensed DM Sans assets. */
+@font-face{font-family:"Aura DM";src:url("/images/figma-projects/synapse/fonts/dm-sans-latin-400-normal.woff2") format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:"Aura DM";src:url("/images/figma-projects/synapse/fonts/dm-sans-latin-600-normal.woff2") format("woff2");font-weight:600 700;font-display:swap}
+.aura-app{
+ --au-canvas:#f5f4ec;--au-surface:#fff;--au-selected:#dcebda;--au-brand:#16483b;
+ --au-text:#142d28;--au-muted:#536b62;--au-action:#16483b;--au-on-action:#fff;
+ --au-accent:#d8f36b;--au-on-brand:#fff;--au-muted-brand:#b9cdc4;
+ --au-line:#dde4d9;--au-strong:#71877d;--au-focus:#16483b;
+ --au-track:#dde4d9;--au-fill:#16483b;--au-positive:#16483b;--au-positive-fill:#43805c;
+ --au-warning:#78520c;--au-warning-bg:#f7e5b0;--au-error:#763529;--au-error-bg:#fae5df;--au-negative-fill:#a9513f;
+ --au-info:#315c7a;--au-info-bg:#dce9f2;--au-secondary-fill:#315c7a;
+ --au-space-4:4px;--au-space-8:8px;--au-space-12:12px;--au-space-16:16px;--au-space-20:20px;--au-space-24:24px;
+ --au-radius-card:16px;--au-radius-button:14px;--au-radius-feature:20px;--au-touch:44px;
+ font-family:"Aura DM",system-ui,sans-serif;font-size:1rem;line-height:1.5;color:var(--au-text);font-weight:400;
+ width:100%;height:100%;min-height:0;min-width:0;display:flex;flex:1;isolation:isolate;container-type:inline-size;
+}
+.aura-app[data-theme="dark"]{
+ --au-canvas:#0e2520;--au-surface:#142d28;--au-selected:#103b30;--au-brand:#16483b;
+ --au-text:#f5f4ec;--au-muted:#b9cdc4;--au-action:#d8f36b;--au-on-action:#142d28;
+ --au-line:#38584e;--au-strong:#71877d;--au-focus:#d8f36b;--au-track:#38584e;--au-fill:#d8f36b;
+ --au-positive:#96c9a2;--au-positive-fill:#96c9a2;--au-warning:#f7d88a;--au-warning-bg:#503c1c;
+ --au-error:#ffb5a5;--au-error-bg:#422c25;--au-negative-fill:#ffb5a5;--au-info:#b3d5f0;--au-info-bg:#203e4b;--au-secondary-fill:#98bad5;
+ color-scheme:dark;
+}
+.aura-app *,.aura-app *::before,.aura-app *::after{box-sizing:border-box;min-width:0}
+.aura-app :is(h1,h2,h3,p,dl,dd,figure){margin:0}
+.aura-app :is(button,input,select,textarea){font:inherit;color:inherit}
+.aura-app button{border:0;padding:0;margin:0;background:none;cursor:pointer;text-align:left;letter-spacing:normal}
+.aura-app button:disabled{cursor:not-allowed}
+.aura-app :is(button,input,select,textarea,[tabindex]):focus-visible{outline:2px solid var(--au-focus);outline-offset:2px}
+.aura-app .au-stage{display:flex;justify-content:center;align-items:center;flex:1;min-height:0;overflow:hidden;background:#10352c;background:radial-gradient(ellipse at 50% 12%,#32574b,#10352c 56%,#0e2520);padding:16px}
+.aura-app .au-phone{container-name:aura-phone;container-type:inline-size;display:flex;flex-direction:column;width:min(100%,390px);height:min(100%,844px);min-height:0;background:var(--au-canvas);border-radius:24px;border:1px solid var(--au-line);box-shadow:0 18px 60px #06171280;overflow:hidden;position:relative;color:var(--au-text);color-scheme:inherit}
+.aura-app .au-status{height:46px;min-height:46px;display:flex;justify-content:space-between;align-items:center;padding:8px 16px;font-size:.75rem;line-height:1.34}
+.aura-app .au-status b{font-size:.8125rem;font-weight:700}
+.aura-app .au-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:64px;padding:4px 16px;flex-shrink:0}
+.aura-app .au-top h1{font-size:1.5rem;line-height:1.25;letter-spacing:-.015em;font-weight:700;overflow-wrap:anywhere}
+.aura-app .au-detail-top h1{text-align:center;flex:1}
+.aura-app .au-header-spacer{width:44px;flex:0 0 44px}
+.aura-app .au-scroll{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--au-strong) transparent;padding:12px 20px}
+.aura-app .au-content{display:flex;flex-direction:column;gap:12px;min-height:100%;width:100%}
+.aura-app .au-flow{display:flex;flex-direction:column;gap:8px}
+.aura-app .au-plan-flow{display:flex;flex-direction:column;gap:6px}
+.aura-app .au-tabbar{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;padding:8px;gap:6px;min-height:88px;flex-shrink:0;background:var(--au-surface);backdrop-filter:none}
+.aura-app .au-tabbar>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:2px;padding:0}
+.aura-app .au-tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:54px;font-size:.8125rem;font-weight:700;line-height:1.3;color:var(--au-muted);border-radius:14px;text-align:center;padding:6px 2px;overflow-wrap:anywhere}
+.aura-app .au-tabbar button[aria-current="page"]{color:var(--au-action);background:var(--au-selected)}
+.aura-app .au-tabbar i{display:block;width:16px;height:4px;background:var(--au-track);border-radius:4px}
+.aura-app .au-tabbar button[aria-current="page"] i{width:24px;background:var(--au-fill)}
+.aura-app .au-home-indicator{width:112px;height:4px;background:var(--au-strong);border-radius:4px;display:block;flex:none}
+.aura-app .au-home-only{height:26px;min-height:26px;display:grid;place-items:center}
+.aura-app .au-button{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;border-radius:var(--au-radius-button);padding:10px 14px;text-align:center;font-weight:700;font-size:.9375rem;line-height:1.35;overflow-wrap:anywhere;border:1px solid transparent;background:var(--au-action);color:var(--au-on-action)}
+.aura-app .au-button.au-secondary{background:var(--au-surface);color:var(--au-action);border-color:var(--au-strong)}
+.aura-app .au-button.au-danger{background:var(--au-error);color:var(--au-surface)}
+.aura-app[data-theme="dark"] .au-button.au-danger{color:#142d28}
+.aura-app .au-button:disabled{background:var(--au-track);color:var(--au-strong)}
+.aura-app .au-button:not(:disabled):hover{filter:brightness(.95)}
+.aura-app .au-link{color:var(--au-action);font-size:.8125rem;line-height:1.3;font-weight:700;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;overflow-wrap:anywhere;padding:4px}
+.aura-app .au-link:hover{text-decoration:underline}
+.aura-app .au-actions{display:flex;flex-direction:column;gap:10px;margin-top:auto;padding-top:8px}
+.aura-app .au-panel,.aura-app .au-notice,.aura-app .au-field{background:var(--au-surface);border-radius:var(--au-radius-card);padding:12px;display:flex;flex-direction:column;gap:4px;overflow-wrap:anywhere}
+.aura-app .au-panel strong,.aura-app .au-notice strong{font-size:.9375rem;line-height:1.35;font-weight:700}
+.aura-app .au-panel small,.aura-app .au-panel p,.aura-app .au-notice p,.aura-app .au-intro p{color:var(--au-muted);font-size:.8125rem;line-height:1.5}
+.aura-app .au-intro{display:flex;flex-direction:column;gap:8px;overflow-wrap:anywhere}
+.aura-app .au-intro h2{font-size:1.875rem;font-weight:700;line-height:1.27;letter-spacing:-.02em}
+.aura-app .au-intro p{font-size:1rem;line-height:1.5}
+.aura-app .au-notice{padding:14px;background:var(--au-info-bg);color:var(--au-info)}
+.aura-app .au-notice p{color:inherit}
+.aura-app .au-notice-success{background:var(--au-selected);color:var(--au-action)}
+.aura-app .au-notice-warning{background:var(--au-warning-bg);color:var(--au-warning)}
+.aura-app .au-notice-error{background:var(--au-error-bg);color:var(--au-error)}
+.aura-app .au-notice .au-button{margin-top:8px;background:var(--au-action);color:var(--au-on-action);border-color:transparent}
+.aura-app .au-section-title{display:flex;justify-content:space-between;align-items:center;gap:6px;min-height:28px}
+.aura-app .au-section-title h2{font-size:1.0625rem;line-height:1.3;font-weight:700;overflow-wrap:anywhere}
+.aura-app .au-section-title:has(.au-link){min-height:32px}
+.aura-app .au-section-title .au-link{margin-block:-6px}
+.aura-app .au-welcome{background:var(--au-brand);color:var(--au-on-brand);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.aura-app .au-wordmark{font-size:3rem;line-height:1.25;letter-spacing:-.045em;font-weight:700}
+.aura-app .au-welcome h1{font-size:1.875rem;font-weight:700;line-height:1.27;letter-spacing:-.02em}
+.aura-app .au-welcome p{color:var(--au-muted-brand);line-height:1.5}
+.aura-app .au-balance,.aura-app .au-budget-summary{background:var(--au-brand);color:var(--au-on-brand);border-radius:var(--au-radius-feature);padding:20px;display:flex;flex-direction:column;gap:8px}
+.aura-app .au-balance{min-height:164px}
+.aura-app .au-balance p,.aura-app .au-budget-summary small{color:var(--au-muted-brand);font-size:.875rem;line-height:1.3}
+.aura-app .au-big-number,.aura-app .au-budget-summary .au-big-number{font-size:2.5rem;font-weight:700;line-height:1.2;letter-spacing:-.045em;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.aura-app .au-balance>div{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.aura-app .au-balance small{font-size:.75rem;color:var(--au-muted-brand)}
+.aura-app .au-balance .au-link{color:var(--au-on-brand);margin:-8px -4px -8px 0}
+.aura-app .au-balance .au-link:focus-visible{outline-color:var(--au-accent)}
+.aura-app .au-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.aura-app .au-kpi{display:flex;flex-direction:column;gap:6px;min-height:124px;background:var(--au-surface);border-radius:16px;padding:16px}
+.aura-app .au-kpi small{font-size:.75rem;color:var(--au-muted);line-height:1.33}
+.aura-app .au-kpi strong{font-size:1.375rem;line-height:1.27;font-weight:700;overflow-wrap:anywhere}
+.aura-app .au-transactions{border-radius:16px;background:var(--au-surface)}
+.aura-app .au-transaction{min-height:68px;display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;width:100%;align-items:center;padding:12px;border-radius:14px;background:var(--au-surface)}
+.aura-app .au-transaction:hover,.aura-app .au-row:hover{background:var(--au-selected)}
+.aura-app .au-monogram{width:40px;height:40px;border-radius:12px;background:var(--au-selected);color:var(--au-action);display:grid;place-items:center;font-size:1.0625rem;font-weight:700}
+.aura-app .au-transaction-label{display:flex;flex-direction:column;gap:2px;overflow-wrap:anywhere}
+.aura-app .au-transaction strong{font-size:.9375rem;line-height:1.33;font-weight:700}
+.aura-app .au-transaction small{font-size:.75rem;color:var(--au-muted);line-height:1.33}
+.aura-app .au-amount{text-align:right;overflow-wrap:anywhere;max-width:8rem;font-variant-numeric:tabular-nums}
+.aura-app .au-positive{color:var(--au-positive)}
+.aura-app .au-muted{color:var(--au-muted)}
+.aura-app .au-field strong{font-size:.8125rem;font-weight:700;line-height:1.3}
+.aura-app .au-field :is(input,select,textarea){width:100%;min-height:48px;padding:10px 12px;border-radius:12px;border:1px solid var(--au-strong);background:var(--au-canvas);color:var(--au-text);font-size:1rem;line-height:1.4}
+.aura-app .au-field input::placeholder{color:var(--au-muted);opacity:1}
+.aura-app .au-field [aria-invalid="true"]{border-color:var(--au-error);border-width:2px}
+.aura-app .au-field small{color:var(--au-muted);font-size:.75rem;line-height:1.35}
+.aura-app .au-field small.au-field-error{color:var(--au-error)}
+.aura-app .au-field:has(input[type="search"]){min-height:116px}
+.aura-app .au-filter-row{display:grid;grid-template-columns:1fr 1.04fr;gap:12px}
+.aura-app .au-filter-row .au-button{font-size:.8125rem;min-height:44px;border-radius:999px;padding:8px}
+.aura-app .au-progress{background:var(--au-track);width:100%;height:8px;border-radius:99px;overflow:hidden}
+.aura-app .au-progress span{display:block;height:100%;border-radius:99px;background:var(--au-fill)}
+.aura-app .au-progress-positive span{background:var(--au-positive-fill)}
+.aura-app .au-progress-secondary span{background:var(--au-secondary-fill)}
+.aura-app .au-progress-warning span{background:var(--au-warning)}
+.aura-app .au-progress-negative span{background:var(--au-negative-fill)}
+.aura-app .au-budget-summary{gap:8px;padding:20px}
+.aura-app .au-budget-summary .au-progress{background:#2c6050}
+.aura-app .au-budget-summary .au-progress span{background:var(--au-accent)}
+.aura-app .au-budget-summary b{font-size:.8125rem;font-weight:700;line-height:1.3}
+.aura-app .au-budget{border-radius:16px;background:var(--au-surface);width:100%;min-height:116px;padding:16px;display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.aura-app .au-budget>div:first-child,.aura-app .au-inline,.aura-app .au-goal-top{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.aura-app .au-budget strong,.aura-app .au-budget span,.aura-app .au-budget small{font-size:.875rem;line-height:1.35}
+.aura-app .au-budget span,.aura-app .au-budget small{color:var(--au-muted)}
+.aura-app .au-budget-warning small{color:var(--au-warning)}
+.aura-app .au-budget-negative small{color:var(--au-error)}
+.aura-app .au-other-budget{background:var(--au-surface);padding:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;border-radius:12px;min-height:52px;font-size:.875rem;color:var(--au-muted)}
+.aura-app .au-other-budget strong{color:var(--au-text);text-align:right}
+.aura-app .au-goal{display:flex;flex-direction:column;gap:8px;border-radius:16px;background:var(--au-surface);padding:16px;min-height:152px;width:100%;overflow-wrap:anywhere}
+.aura-app .au-goal.au-featured{background:var(--au-selected)}
+.aura-app .au-goal-top strong{font-size:1.0625rem;font-weight:700;line-height:1.3}
+.aura-app .au-goal-top b{font-size:.8125rem;line-height:1.3;color:var(--au-action)}
+.aura-app .au-goal small{font-size:.75rem;line-height:1.33;color:var(--au-muted)}
+.aura-app .au-goal-number{font-size:1.375rem;font-weight:700;line-height:1.27;letter-spacing:-.025em}
+.aura-app .au-row,.aura-app .au-choice{width:100%;background:var(--au-surface);border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px;min-height:68px;overflow-wrap:anywhere}
+.aura-app .au-row-copy,.aura-app .au-choice>span:first-child{display:flex;flex-direction:column;gap:4px;flex:1}
+.aura-app .au-row strong,.aura-app .au-choice strong,.aura-app .au-toggle strong{font-size:.9375rem;line-height:1.3}
+.aura-app .au-row small,.aura-app .au-choice small,.aura-app .au-toggle small{color:var(--au-muted);font-size:.75rem;line-height:1.35}
+.aura-app .au-row-action,.aura-app .au-choice>span:last-child{font-size:.8125rem;color:var(--au-action);font-weight:700;text-align:right;max-width:45%}
+.aura-app .au-choice-selected{box-shadow:inset 0 0 0 1px var(--au-action);background:var(--au-selected)}
+.aura-app .au-choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.aura-app .au-choice-grid .au-choice{min-height:48px;gap:4px}
+.aura-app .au-choice-grid .au-choice>span:last-child{font-size:.6875rem}
+.aura-app .au-check{display:flex;gap:10px;align-items:center;min-height:48px;padding:12px;background:var(--au-surface);border-radius:12px;font-size:.875rem;cursor:pointer}
+.aura-app .au-check input{flex:none;appearance:auto;width:22px;height:22px;accent-color:var(--au-action)}
+.aura-app .au-toggle{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:54px;position:relative;cursor:pointer;padding:8px 0}
+.aura-app .au-toggle+ .au-toggle{border-top:1px solid var(--au-line)}
+.aura-app .au-toggle>span:first-child{display:flex;flex-direction:column;gap:3px;flex:1}
+.aura-app .au-toggle input{position:absolute;right:0;width:44px;height:44px;opacity:0;cursor:pointer}
+.aura-app .au-switch{width:44px;height:26px;flex:none;border:1px solid var(--au-strong);border-radius:20px;background:var(--au-track);display:flex;align-items:center;padding:3px;pointer-events:none}
+.aura-app .au-switch::before{content:"";width:18px;height:18px;background:var(--au-muted);border-radius:50%}
+.aura-app .au-toggle input:checked+.au-switch{background:var(--au-action);border-color:var(--au-action);justify-content:flex-end}
+.aura-app .au-toggle input:checked+.au-switch::before{background:var(--au-on-action)}
+.aura-app .au-toggle input:focus-visible+.au-switch{outline:2px solid var(--au-focus);outline-offset:2px}
+.aura-app .au-values{padding:0 12px}
+.aura-app .au-values dl>div{padding:12px 0;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.aura-app .au-values dl>div+div{border-top:1px solid var(--au-line)}
+.aura-app .au-values dt{font-size:.8125rem;color:var(--au-muted)}
+.aura-app .au-values dd{font-size:.875rem;font-weight:700;text-align:right;overflow-wrap:anywhere}
+.aura-app .au-detail-money{padding:20px;gap:8px}
+.aura-app .au-detail-money b{font-size:2rem;line-height:1.2;font-weight:700;overflow-wrap:anywhere;letter-spacing:-.03em}
+.aura-app .au-profile{display:flex;flex-direction:row;gap:12px;align-items:center;padding:16px}
+.aura-app .au-profile div{display:flex;flex-direction:column}
+.aura-app .au-avatar{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--au-selected);color:var(--au-action);font-weight:700;flex:none}
+.aura-app .au-chart{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:12px;padding:12px 0 4px}
+.aura-app .au-chart>div{display:flex;align-items:center;flex-direction:column;gap:6px;font-size:.75rem;color:var(--au-muted)}
+.aura-app .au-chart i{width:74%;max-width:40px;background:var(--au-fill);border-radius:8px 8px 2px 2px}
+.aura-app .au-toast,.aura-app .au-storage-warning{flex-shrink:0;font-size:.8125rem;color:var(--au-action);background:var(--au-selected);font-weight:600;padding:8px 16px;text-align:center}
+.aura-app .au-storage-warning{color:var(--au-warning);background:var(--au-warning-bg)}
+@container (max-width:480px){
+ .aura-app .au-stage{padding:0;background:var(--au-canvas)}
+ .aura-app .au-phone{width:100%;height:100%;max-height:none;border:0;border-radius:0;box-shadow:none}
+}
+@container (max-width:350px){
+ .aura-app .au-scroll{padding-inline:14px}
+ .aura-app .au-top{padding-inline:12px}
+ .aura-app .au-top h1{font-size:1.375rem}
+ .aura-app .au-header-spacer{width:34px;flex-basis:34px}
+ .aura-app .au-transaction{gap:8px;padding:10px;grid-template-columns:36px minmax(0,1fr) auto}
+ .aura-app .au-monogram{width:36px;height:36px}
+ .aura-app .au-amount{max-width:6rem}
+ .aura-app .au-balance,.aura-app .au-budget-summary{padding:16px}
+ .aura-app .au-big-number,.aura-app .au-budget-summary .au-big-number{font-size:2rem}
+}
+@media(prefers-reduced-motion:reduce){.aura-app *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Text zoom: when the available phone width is less than fourteen current
+   root text units, stack the header and use a 2×2 navigation grid. This
+   preserves readable control labels instead of shrinking or truncating them. */
+@container aura-phone (max-width:14rem){
+ .aura-app .au-top{flex-wrap:wrap;gap:2px;align-items:flex-start}
+ .aura-app .au-root-top h1{flex:1 1 100%}
+ .aura-app .au-root-top .au-link{margin-left:auto}
+ .aura-app .au-detail-top h1{flex:1 1 100%;text-align:left}
+ .aura-app .au-header-spacer{display:none}
+ .aura-app .au-top h1{font-size:1.25rem}
+ .aura-app .au-tabbar>div{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+ .aura-app .au-tabbar button{min-height:48px;overflow-wrap:normal}
+ .aura-app .au-section-title{flex-wrap:wrap}
+ .aura-app .au-section-title .au-link{margin-block:0}
+ .aura-app .au-kpi-grid,.aura-app .au-choice-grid,.aura-app .au-filter-row{grid-template-columns:1fr}
+ .aura-app .au-row,.aura-app .au-choice,.aura-app .au-budget>div:first-child,.aura-app .au-other-budget{flex-wrap:wrap}
+ .aura-app .au-row-copy,.aura-app .au-choice>span:first-child{flex:1 1 100%}
+ .aura-app .au-row-action,.aura-app .au-choice>span:last-child{max-width:100%}
+ .aura-app .au-transaction{grid-template-columns:36px minmax(0,1fr)}
+ .aura-app .au-amount{grid-column:2;text-align:left;max-width:none}
+ .aura-app .au-values dl>div{flex-wrap:wrap}
+ .aura-app .au-values dt,.aura-app .au-values dd{flex:1 1 100%;text-align:left}
+ .aura-app .au-big-number,.aura-app .au-budget-summary .au-big-number{font-size:1.5rem;letter-spacing:-.03em}
+}

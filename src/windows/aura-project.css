@@ -1,0 +1,21 @@
+#figma .aura-study-hero{background:#102d27;border-color:#38584e;color:#f5f4ec}
+#figma .aura-study-hero .nexus-eyebrow,#figma .aura-study-hero h3{color:#d8f36b}
+#figma .aura-study-hero h3{letter-spacing:-.055em}
+#figma .aura-study-hero .nexus-lead,#figma .aura-study-hero figcaption{color:#b9cdc4}
+#figma .aura-study-hero .nexus-action{background:#21463a;border-color:#71877d;color:#f5f4ec}
+#figma .aura-study-hero .nexus-primary,#figma .aura-project .nexus-finale .nexus-primary{background:#d8f36b;border-color:#d8f36b;color:#142d28}
+#figma .aura-study-hero .nexus-primary:hover,#figma .aura-project .nexus-finale .nexus-primary:hover{background:#e5fa9a}
+#figma .aura-study-hero .nexus-hero-figure img{border-color:#38584e}
+#figma .aura-section-intro{margin-bottom:12px}
+#figma .aura-evidence{display:grid;gap:12px;margin:14px 0;grid-template-columns:minmax(0,1fr)}
+#figma .aura-evidence figure{min-width:0;border:1px solid var(--fg-border);border-radius:12px;overflow:hidden;background:var(--fg-panel)}
+#figma .aura-evidence img{display:block;width:100%;height:auto}
+#figma .aura-evidence figcaption{font-size:12px;line-height:1.4;color:var(--fg-muted);padding:10px 12px}
+#figma .aura-project .nexus-brief p+p{margin-top:10px}
+#figma .aura-loading{padding:24px;color:var(--fg-muted)}
+#figma .aura-live .aura-app{height:auto;flex:1;min-height:0}
+
+#figma .aura-hero-phones>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:16px 20px;background:#21463a;border:1px solid #38584e;border-radius:18px;align-items:start}
+#figma .aura-hero-phones img{display:block;width:100%;max-width:200px;justify-self:center;border-radius:14px}
+#figma .aura-hero-phones img:nth-child(2){margin-top:21px}
+@media(max-width:600px){#figma .aura-hero-phones>div{padding:10px;gap:8px}}

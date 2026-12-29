@@ -41,4 +41,18 @@ export const figmaProjects = [
     caseStudy: true,
     tags: ["90 design frames", "Relay system", "React demo"],
   },
+  {
+    id: "aura",
+    title: "Aura",
+    subtitle: "Mobile financial wellness · Consumer product",
+    category: "Product design",
+    description: "A calm, read-only money snapshot with stateful mobile workflows, accessibility evidence, and an interactive React demo.",
+    image: "/images/figma-projects/aura/cover.png",
+    imageAlt: "Aura — Money, in a better light. Figma case study cover showing Today in light mode and Goals in dark mode.",
+    url: "https://www.figma.com/design/UVLseoe0727qODbC5X507T/Aura?node-id=74-2",
+    prototype: "https://www.figma.com/proto/UVLseoe0727qODbC5X507T/Aura?node-id=39-2115",
+    demo: "/aura.html",
+    caseStudy: true,
+    tags: ["92 mobile frames", "143 variables", "React demo"],
+  },
 ];
