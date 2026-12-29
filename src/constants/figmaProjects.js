@@ -55,4 +55,18 @@ export const figmaProjects = [
     caseStudy: true,
     tags: ["92 mobile frames", "143 variables", "React demo"],
   },
+  {
+    id: "forma",
+    title: "FORMA",
+    subtitle: "Editorial commerce · Furniture, lighting & objects",
+    category: "Product design",
+    description: "A photography-led retail experience, from room discovery and product confidence to responsive checkout and recovery.",
+    image: "/images/figma-projects/forma/cover.png",
+    imageAlt: "FORMA case study cover — Spaces worth living in, with warm interior photography and refined editorial typography.",
+    url: "https://www.figma.com/design/OnWRHEJpMDI3NIoWQYaNDH/Forma?node-id=57-2",
+    prototype: "https://www.figma.com/proto/OnWRHEJpMDI3NIoWQYaNDH/Forma?node-id=44-3018",
+    demo: "/projects/forma/index.html",
+    caseStudy: true,
+    tags: ["69 prototype frames", "25 photographs", "Live storefront"],
+  },
 ];

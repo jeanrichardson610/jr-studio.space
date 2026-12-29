@@ -9,6 +9,7 @@ import NexusProject from "./NexusProject";
 import SynapseProject from "./SynapseProject";
 import PrismProject from "./PrismProject";
 import AuraProject from "./AuraProject";
+import FormaProject from "./FormaProject";
 
 const ALL = "All files";
 const categories = [...new Set(figmaProjects.map((project) => project.category))];
@@ -96,6 +97,8 @@ function Figma() {
           <SynapseProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
         ) : activeProject.id === "aura" ? (
           <AuraProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
+        ) : activeProject.id === "forma" ? (
+          <FormaProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
         ) : (
           <NexusProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
         )
