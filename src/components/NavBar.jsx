@@ -79,7 +79,7 @@ const NavBar = () => {
     const themeIcon = themeIconRef.current;
 
     // Warm both wallpaper assets before the theme button is used.
-    const wallpapers = ["/images/gall11.jpeg", "/images/gall12.jpeg"].map((src) => {
+    const wallpapers = ["/images/wall1.jpg", "/images/wall2.jpg"].map((src) => {
       const image = new window.Image();
       image.src = src;
       return image;

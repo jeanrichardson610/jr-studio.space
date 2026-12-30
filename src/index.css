@@ -7,7 +7,7 @@ html,
 body {
   min-height: 100vh;
   overflow-x: hidden;
-  background-image: var(--wallpaper-url, url("/images/wall-1.jpg"));
+  background-image: var(--wallpaper-url, url("/images/wall1.jpg"));
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center; /* for GSAP opacity animation */
