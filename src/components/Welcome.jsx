@@ -2,6 +2,9 @@ import React, { useRef } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { Draggable } from "gsap/Draggable";
+import { ArrowUpRight, FileText, Layers3 } from "lucide-react";
+import useWindowStore from "#store/window";
+import "./career-entry.css";
 
 const FONT_WEIGHTS = {
   subtitle: { min: 100, max:400, default: 100},
@@ -75,6 +78,7 @@ const Welcome = React.memo(() => {
   const subtitleRef = useRef(null);
   const welcomeContainerRef = useRef(null);
   const welcomePlaceholderRef = useRef(null);
+  const openWindow = useWindowStore((state) => state.openWindow);
 
   useGSAP(() => {
     const titleCleanup = setupTextHover(titleRef.current, 'title');
@@ -99,14 +103,10 @@ const Welcome = React.memo(() => {
         cursor: "grab",
         activeCursor: "grabbing",
         zIndexBoost: false, // Prevent z-index from increasing on drag
+        dragClickables: false,
         onDragStart: function () {
           // Show dotted placeholder
           gsap.to(welcomePlaceholder, { opacity: 1, duration: 0.2 });
-        },
-        onDrag: function () {
-          const isWithinSnapZone = 
-            Math.abs(this.x) < snapThreshold && 
-            Math.abs(this.y) < snapThreshold;
         },
         onDragEnd: function () {
           const isWithinSnapZone = 
@@ -145,13 +145,22 @@ const Welcome = React.memo(() => {
             100
           )}
         </p>
-        <h1 ref={titleRef} className="mt-7">
+        <h1 ref={titleRef} className="career-welcome-title mt-3">
           {renderText(
             "portfolio",
-            "text-8xl sm:text-7xl md:text-9xl italic font-georama text-white  drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)] tracking-wide" 
+            "text-6xl sm:text-7xl md:text-8xl italic font-georama text-white  drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)] tracking-wide" 
           )}
         </h1>
-       
+        <p className="career-welcome-role">UI/UX Designer <span aria-hidden="true">·</span> Product Design <span aria-hidden="true">·</span> Figma &amp; Design Systems</p>
+        <div className="career-welcome-actions" aria-label="Portfolio shortcuts">
+          <button type="button" className="career-entry-primary" onClick={() => openWindow("figma", { projectId: null })}>
+            <Layers3 size={18} aria-hidden="true" /> Figma projects
+          </button>
+          <button type="button" onClick={() => openWindow("resume", { resumeId: "master" })}>
+            <FileText size={18} aria-hidden="true" /> Résumés
+          </button>
+          <a href="/recruiter.html">Recruiter view <ArrowUpRight size={16} aria-hidden="true" /></a>
+        </div>
       </section>
       
       {/* Placeholder for welcome text */}

@@ -1,0 +1,59 @@
+#resume.window-root {
+  --resume-bg: #f8f8fa;
+  --resume-panel: #fff;
+  --resume-text: #20212a;
+  --resume-border: #d9dbe4;
+  --resume-accent: #5140c2;
+  --resume-subtle: #626779;
+  position: absolute;
+  top: clamp(58px, 9vh, 90px);
+  left: max(20px, calc((100vw - 770px) / 2));
+  width: min(770px, calc(100vw - 40px));
+  height: min(740px, calc(100dvh - 155px));
+  max-height: calc(100dvh - 110px);
+  min-width: 0;
+  background: var(--resume-bg);
+  color: var(--resume-text);
+  border: 1px solid var(--resume-border);
+  overflow: hidden;
+}
+.dark-mode #resume.window-root {
+  --resume-bg: #15151e;
+  --resume-panel: #20212d;
+  --resume-text: #f3f2f8;
+  --resume-border: #363744;
+  --resume-accent: #b6aaff;
+  --resume-subtle: #adb1c3;
+}
+#resume .resume-shell { height: 100%; min-height: 0; display: flex; flex-direction: column; }
+#resume #window-header { flex: 0 0 auto; gap: 12px; }
+#resume .resume-toolbar { flex: 0 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 14px; padding: 16px; border-bottom: 1px solid var(--resume-border); background: var(--resume-panel); }
+#resume .resume-select { display: grid; gap: 5px; min-width: 0; }
+#resume .resume-select label { font-size: 12px; font-weight: 600; color: var(--resume-subtle); }
+#resume .resume-select select { min-width: 0; width: 100%; height: 40px; font: inherit; font-size: 13px; border: 1px solid var(--resume-border); border-radius: 8px; padding: 0 10px; background: var(--resume-bg); color: var(--resume-text); }
+#resume .resume-actions { display: flex; flex-wrap: wrap; gap: 8px; align-self: end; }
+#resume .resume-actions a { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--resume-border); border-radius: 8px; text-decoration: none; min-height: 40px; padding: 9px 12px; font-size: 13px; font-weight: 600; color: var(--resume-text); }
+#resume .resume-actions a:hover { border-color: var(--resume-accent); }
+#resume .resume-actions a.resume-download { background: #5140c2; color: white; border-color: #5140c2; }
+#resume .resume-meta { grid-column: 1/-1; color: var(--resume-subtle); font-size: 12px; line-height: 1.4; }
+#resume .resume-preview { flex: 1; min-height: 0; overflow: auto; padding: 12px; background: var(--resume-bg); }
+#resume .resume-preview .react-pdf__Document { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+/* Keep the PDF text-selection layer transparent */
+#resume .resume-preview .react-pdf__Page .textLayer :is(span, br) {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+}
+#resume .resume-preview .react-pdf__Page canvas { display: block; }
+#resume .resume-message { padding: 24px 12px; text-align: center; font-size: 14px; }
+#resume .resume-message a { display: inline-block; margin-top: 12px; text-decoration: underline; color: var(--resume-accent); }
+#resume :is(a,select):focus-visible { outline: 2px solid var(--resume-accent); outline-offset: 3px; }
+@media (max-width:1200px) {
+  #resume.window-root { position: fixed !important; top: clamp(58px,9vh,90px) !important; left: max(12px,calc((100vw - 770px)/2)) !important; transform: none !important; width: min(770px,calc(100vw - 24px)) !important; height: min(740px,calc(100dvh - 150px)) !important; }
+}
+@media (max-width:640px) {
+  #resume.window-root { top: 58px !important; left: 10px !important; width: calc(100vw - 20px) !important; max-width: none; height: calc(100dvh - 132px) !important; max-height: none; }
+  #resume .resume-toolbar { grid-template-columns: 1fr; padding: 12px; }
+  #resume .resume-actions { display: grid; grid-template-columns: 1fr 1fr; }
+}
+#resume.window-root[data-maximized="true"] { position: fixed !important; inset: 0 !important; transform: none !important; width: 100vw !important; height: 100dvh !important; max-width: none; max-height: none; border-radius: 0; }

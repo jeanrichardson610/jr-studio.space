@@ -36,8 +36,8 @@ function ProjectCard({ project, onSelect }) {
           {project.tags.map((tag) => <li key={tag}>{tag}</li>)}
         </ul>
         <div className="figma-card-footer">
-          <span className="figma-file-kind"><img src="/images/figma-logo.webp" alt="" /> {project.caseStudy ? "Product case study" : "Figma design file"}</span>
-          {project.id === "prism" && <a className="prism-card-link" href={project.url} target="_blank" rel="noopener noreferrer">Figma file <ArrowUpRight size={13} aria-hidden="true" /></a>}
+          <span className="figma-file-kind"><img src="/images/figma-logo.webp" alt="" /> {project.caseStudy ? "Independent project" : "Figma design file"}</span>
+          {project.caseStudy && <a className="figma-file-link" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`Open ${project.title} Figma file (new tab)`}>Figma file <ArrowUpRight size={13} aria-hidden="true" /></a>}
           {project.caseStudy ? (
             <button type="button" className="nexus-card-open" onClick={() => onSelect(project)} aria-label={`View ${project.title} case study`}>View case study <ArrowUpRight size={13} aria-hidden="true" /></button>
           ) : (
@@ -65,6 +65,19 @@ function Figma() {
   const [activeProject, setActiveProject] = useState(null);
   const headingRef = useRef(null);
   const isOpen = useWindowStore((state) => state.windows.figma.isOpen);
+  const request = useWindowStore((state) => state.windows.figma.data);
+  // A direct URL or portfolio shortcut selects a known project, or resets to the library.
+  useEffect(() => {
+    if (!isOpen) {
+      setActiveProject(null);
+      return;
+    }
+    if (request) {
+      setActiveProject(figmaProjects.find((project) => project.id === request.projectId) || null);
+      setCategory(ALL);
+      setQuery("");
+    }
+  }, [request, isOpen]);
 
   useEffect(() => {
     if (isOpen && !activeProject) headingRef.current?.focus({ preventScroll: true });
@@ -138,7 +151,7 @@ function Figma() {
           <div className="figma-content-top">
             <div>
               <h3 ref={headingRef} tabIndex={-1}>Design projects</h3>
-              <p>Explore Jean Richardson’s Figma files.</p>
+              <p>Explore six independent project concepts, Figma source files and interactive demos.</p>
             </div>
             <div className="figma-search">
               <Search size={17} strokeWidth={1.7} aria-hidden="true" />

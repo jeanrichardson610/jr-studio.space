@@ -8,10 +8,10 @@ export const figmaProjects = [
     description: "Native design tokens, reusable components, and a responsive product workflow in light and dark modes.",
     image: "/images/figma-projects/prism-cover.png",
     imageAlt: "Prism — Designed to scale. Dark desktop and light mobile Spatia interfaces.",
-    url: "https://www.figma.com/design/YiB98dYtuD0b4X5N3GJkuu/Prism?node-id=0-1&t=AVElUU2WHo5MiCQR-1",
+    url: "https://www.figma.com/design/YiB98dYtuD0b4X5N3GJkuu/Prism?node-id=0-1",
     caseStudy: true,
     demo: "/prism.html",
-    tags: ["68 variables", "30 component families", "124 variants"],
+    tags: ["68 variables", "30 component families", "124 mapped variants"],
   },
   {
     id: "nexus",

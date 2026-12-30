@@ -1,0 +1,35 @@
+#welcome { width: min(760px, calc(100vw - 48px)); text-align: center; }
+#welcome .career-welcome-title { line-height: 1.05; }
+#welcome .career-welcome-role {
+  margin-top: 19px;
+  color: white;
+  font-family: Georama, system-ui, sans-serif;
+  font-size: clamp(15px, 2vw, 21px);
+  font-weight: 550;
+  line-height: 1.5;
+  text-shadow: 0 2px 14px #000, 0 1px 5px #000;
+}
+#welcome .career-welcome-role span { margin: 0 3px; opacity: .8; }
+#welcome .career-welcome-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; margin-top: 22px; width: 100%; }
+#welcome .career-welcome-actions :is(button,a) {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 15px;
+  border-radius: 10px; background: #171923d9; border: 1px solid #ffffff47; backdrop-filter: blur(12px);
+  font: 600 14px/1.2 Georama, system-ui, sans-serif; color: white; cursor: pointer;
+  text-decoration: none; min-height: 44px; transition: background .2s, border-color .2s;
+}
+#welcome .career-welcome-actions .career-entry-primary { background: #f4f3f8; color: #22212f; border-color: #f4f3f8; }
+#welcome .career-welcome-actions :is(button,a):hover { background: #323546; border-color: white; color: white; }
+#welcome .career-welcome-actions :is(button,a):focus-visible { outline: 3px solid #b6aaff; outline-offset: 4px; }
+#terminal .techstack .content > li { align-items: flex-start; gap: 4px; }
+#terminal .techstack .content > li h3 { flex: 0 0 108px; margin-left: 8px; }
+#terminal .techstack .content > li > ul { flex-wrap: wrap; gap: 3px 8px; min-width: 0; flex: 1; }
+#terminal .techstack .content > li > ul > li { font-size: 12px; line-height: 1.45; }
+@media(max-width: 640px) {
+  #welcome { width: calc(100vw - 28px); height: auto; padding: 0 12px; top: 44%; }
+  #welcome .career-welcome-role { max-width: 310px; margin-top: 14px; }
+  #welcome .career-welcome-actions { margin-top: 17px; gap: 8px; }
+  #welcome .career-welcome-actions :is(button,a) { padding: 10px 12px; font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #welcome .career-welcome-actions :is(button,a) { transition: none; }
+}

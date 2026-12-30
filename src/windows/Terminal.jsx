@@ -49,11 +49,11 @@ const Terminal = () => {
         </ul>
         <div className='footnote'>
           <p>
-            <Check size={20} /> 5 of 5 stacks loaded successfully
+            <Check size={20} /> {techStack.length} of {techStack.length} skill categories loaded
           </p>
           <p className='text-black'>
             <Flag size={15} fill='black'/>
-            Render time: 6ms
+            Figma · Product · Engineering
           </p>
         </div>
       </div>

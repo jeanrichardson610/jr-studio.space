@@ -145,3 +145,10 @@
   #figma .figma-project-card, #figma .figma-project-image img, #figma .figma-category { transition: none; }
   #figma .figma-project-card:hover, #figma .figma-project-card:hover img { transform: none; }
 }
+
+/* Direct native files remain individually clickable above the existing card case-study hit area. */
+#figma .figma-file-link {
+  position: relative; z-index: 1; display: inline-flex; gap: 4px; align-items: center;
+  color: var(--fg-accent); font-weight: 650; white-space: nowrap; min-height: 24px;
+}
+#figma .figma-file-link:hover { text-decoration: underline; }

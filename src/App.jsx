@@ -5,6 +5,8 @@ import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/react'
 import { NavBar, Welcome, Dock, Home } from '#components';
 import useWindowStore from '#store/window'
+import { figmaProjects } from './constants/figmaProjects'
+import { getResume } from './constants/career'
 
 const Finder = lazy(() => import('./windows/Finder.jsx'))
 const Resume = lazy(() => import('./windows/Resume.jsx'))
@@ -24,7 +26,7 @@ const Trash = lazy(() => import('./windows/Trash.jsx'))
 gsap.registerPlugin(Draggable);
 
 const App = () => {
-  const { windows } = useWindowStore();
+  const { windows, openWindow } = useWindowStore();
   const [eagerMount, setEagerMount] = useState(false);
   useEffect(() => {
     const saved = localStorage.getItem('wallpaperUrl');
@@ -66,6 +68,19 @@ const App = () => {
     }
   }, []);
 
+  // Allow the lightweight recruiter page and shared URLs to launch a specific window.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const projectId = params.get("project");
+    if (projectId && figmaProjects.some((project) => project.id === projectId)) {
+      openWindow("figma", { projectId });
+    } else if (params.get("view") === "figma") {
+      openWindow("figma", { projectId: null });
+    } else if (params.get("view") === "resume") {
+      openWindow("resume", { resumeId: getResume(params.get("resume")).id });
+    }
+  }, [openWindow]);
+
   useEffect(() => {
     const favicon = document.querySelector("link[rel='icon']");
 
@@ -83,11 +98,11 @@ const App = () => {
   
   return (
     <>
-      <main>
+      <main style={{ isolation: "isolate" }}>
         <NavBar />
         <Welcome />
         <Dock />
-        {eagerMount ? (
+        {(eagerMount || Object.values(windows).some((win) => win.isOpen)) ? (
           <>
             <Suspense fallback={null}><Terminal /></Suspense>
             <Suspense fallback={null}><Safari /></Suspense>

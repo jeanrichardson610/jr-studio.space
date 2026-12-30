@@ -1,8 +1,15 @@
+import { resumes } from "./career.js";
+
 const navLinks = [
   {
     id: 1,
     name: "Projects",
     type: "finder",
+  },
+  {
+    id: 2,
+    name: "Figma",
+    type: "figma",
   },
   {
     id: 3,
@@ -136,26 +143,12 @@ const blogPosts = [
 ];
 
 const techStack = [
-  {
-    category: "Design",
-    items: ["Figma", "Adobe Creative Suite"],
-  },
-  {
-    category: "Frontend",
-    items: ["React.js", "Next.js", "TypeScript", "JavaScript"],
-  },
-  {
-    category: "Styling & Motion",
-    items: ["Tailwind CSS", "Shadcn UI", "GSAP"],
-  },
-  {
-    category: "Backend",
-    items: ["REST APIs", "Strapi", "ElysiaJS"],
-  },
-  {
-    category: "Tools",
-    items: ["Git", "GitHub", "Vercel", "Lucide"],
-  },
+  { category: "Figma", items: ["Auto Layout", "Components", "Variants", "Variables", "Libraries", "Prototyping"] },
+  { category: "Design Systems", items: ["Design tokens", "Semantic modes", "Storybook", "Pattern documentation"] },
+  { category: "Product & UX", items: ["User flows", "Wireframing", "Interaction design", "Usability testing", "Adobe Creative Suite"] },
+  { category: "Accessibility", items: ["WCAG 2.1 AA", "Section 508", "Keyboard interaction", "Remediation"] },
+  { category: "Frontend", items: ["React", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS", "GSAP"] },
+  { category: "Tools", items: ["Git", "GitHub", "Vercel"] },
 ];
 
 const socials = [
@@ -287,6 +280,14 @@ const gallery = [
   {
     id: 21,
     img: "/images/gall20.jpeg",
+  },
+  {
+    id: 22,
+    img: "/images/wall1.jpg",
+  },
+  {
+    id: 23,
+    img: "/images/wall2.jpg",
   },
 ];
 
@@ -607,7 +608,7 @@ const WORK_LOCATION = {
           icon: "/images/folder.png",
           kind: "folder",
           position: "top-55 left-10",
-          windowPosition: "top-[50vh] right-70",
+          windowPosition: "top-[16vh] left-12",
       children: [
         {
           id: 1,
@@ -618,7 +619,8 @@ const WORK_LOCATION = {
           position: "top-5 left-10",
           description: [
             "Hello! Welcome to my portfolio. This is a fully interactive, MacOS-style experience built in React and TypeScript. You can click on the icons in the Dock to open different windows, explore my projects, read about me, and even listen to some music while you browse.",
-            "To navigate, you can use the Dock at the bottom of the screen to open windows, and the Finder window to explore my work. Each project folder contains a description and links to live demos or GitHub repositories. You can also download my resume from the Resume window.",
+            "Start with Figma projects on the welcome screen or the Figma icon in the Dock. All six independent design projects include original Figma file links, case studies and working demos. The Résumés window offers a master resume and four role-specific PDFs.",
+            "If you prefer a conventional portfolio, select Recruiter view on the welcome screen. It gives you direct links to projects, resumes and contact details without opening desktop windows. The Finder retains my earlier work, GitHub links and project descriptions.",
             "Feel free to click around and explore! If you have any questions or want to get in touch, you can find my contact information in the Contact window. Enjoy your visit!",
             "Fun fact! The moon symbol at the top right is the dark and light mode toggle. The background will change as well as fonts and window colors. You can also click on the music icon in the Dock and top right to open the music player and listen to some lofi music while you explore. You can also click on the trash icon in the Dock to see some fun images I've added there.",
           ],
@@ -660,11 +662,12 @@ const ABOUT_LOCATION = {
       kind: "file",
       fileType: "txt",
       position: "top-18 left-50",
-      subtitle: "Meet the Developer Behind the Code",
+      subtitle: "UI/UX Designer · Product Design · Figma & Design Systems",
       description: [
-        "I'm Jean, a UI/UX Designer with a frontend development background — four-plus years designing user-centric, accessible interfaces, and increasingly building the products I design myself in React and TypeScript.",
-        "Based in Phoenix, AZ, I care about the whole path from problem to interface: untangling a confusing user flow, structuring information so it actually makes sense, and sweating the details — whether that's a GSAP micro-interaction or making sure a keyboard user can get through a form as easily as anyone else.",
-        "Outside coding, I learn French with Duolingo and several grammar books. I find it helps my mind stay focused practicing pronunciation, comprehend what I'm hearing, and most importantly, being able to read a foreign language.",
+        "I'm Jean, a Phoenix-based UI/UX designer with 4+ years of professional experience designing accessible, responsive digital products and maintaining scalable design systems.",
+        "At Dynata, I use Figma Auto Layout, components, variants, variables, shared libraries and interactive prototyping to design consistent product interfaces. I partner with product, engineering and QA teams on workflow design and accessibility remediation.",
+        "My independent portfolio demonstrates product design, native Figma systems and interactive frontend implementation across six concepts: Prism–Spatia, Nexus, Synapse, Aura, Forma and Vector. I also manage the live Keep It Katelin photography website.",
+        "I am interested in Product Designer, Design Systems Designer, Design Engineer / Design Technologist and UI/UX Designer opportunities. I enjoy turning complex product requirements into clear, functional interfaces.",
       ],
     },
   ],
@@ -676,17 +679,16 @@ const RESUME_LOCATION = {
   name: "Resume",
   icon: "/icons/file.svg",
   kind: "folder",
-  children: [
-    {
-      id: 1,
-      name: "Resume.pdf",
-      icon: "/images/pdf.png",
-      kind: "file",
-      fileType: "pdf",
-      // you can add `href` if you want to open a hosted resume
-      // href: "/your/resume/path.pdf",
-    },
-  ],
+  children: resumes.map((resume, index) => ({
+    id: index + 1,
+    name: resume.label + ".pdf",
+    icon: "/images/pdf.png",
+    kind: "file",
+    fileType: "pdf",
+    resumeId: resume.id,
+    href: resume.href,
+    position: ["top-5 left-5", "top-5 left-48", "top-5 left-91", "top-42 left-5", "top-42 left-48"][index],
+  })),
 };
 
 const TRASH_LOCATION = {
