@@ -855,3 +855,109 @@ body {
     height: var(--dock-size);
   }
 }
+
+/* Tech Stack — responsive layout improvements */
+
+#terminal .techstack .content > li > ul {
+  flex-wrap: wrap;
+  min-width: 0;
+  flex: 1;
+  column-gap: 0.35rem;
+  row-gap: 0.15rem;
+}
+
+@media (max-width: 768px) {
+  #terminal .techstack {
+    padding: 12px !important;
+    font-size: 12px;
+    line-height: 1.5;
+    max-height: 70dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  #terminal .techstack .label {
+    display: none;
+  }
+
+  #terminal .techstack .content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px 0;
+    padding: 10px 0;
+  }
+
+  #terminal .techstack .content > li {
+    display: grid;
+    grid-template-columns: 16px minmax(0, 1fr);
+    align-items: start;
+    column-gap: 8px;
+    row-gap: 2px;
+    margin: 0;
+    padding: 0;
+  }
+
+  #terminal .techstack .content > li > .check {
+    grid-column: 1;
+    width: 16px;
+    height: 18px;
+  }
+
+  #terminal .techstack .content > li > h3 {
+    grid-column: 2;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+  }
+
+  #terminal .techstack .content > li > ul {
+    grid-column: 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 5px;
+    margin: 0;
+    padding: 0;
+  }
+
+  #terminal .techstack .content > li > ul > li {
+    display: inline;
+    margin: 0;
+    padding: 0;
+  }
+
+  #terminal .techstack .footnote {
+    font-size: 11px;
+  }
+}
+
+/* Tech Stack — consistent desktop and tablet columns */
+@media (min-width: 769px) {
+  #terminal .techstack .content > li {
+    display: grid !important;
+    grid-template-columns: 20px 130px minmax(0, 1fr);
+    column-gap: 16px !important;
+    align-items: start;
+  }
+
+  #terminal .techstack .content > li > h3 {
+    width: auto !important;
+    margin: 0 !important;
+  }
+
+  #terminal .techstack .content > li > ul {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+  }
+
+  #terminal .techstack .label {
+    display: grid !important;
+    grid-template-columns: 130px minmax(0, 1fr);
+    column-gap: 16px;
+    margin-left: 36px;
+  }
+}
+
