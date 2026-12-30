@@ -32,17 +32,17 @@ const Dock = () => {
 
   useGSAP(() => {
     const dock = dockRef.current;
-    if (!dock) return () => {};
+    if (!dock) return;
 
-    const icons = dock.querySelectorAll(".dock-icon");
+    const getIcons = () => dock.querySelectorAll(".dock-icon");
 
-    const animateIcons = (mouseX) => {
+    const animateIcons = (pointerX) => {
       const { left } = dock.getBoundingClientRect();
 
-      icons.forEach((icon) => {
+      getIcons().forEach((icon) => {
         const { left: iconLeft, width } = icon.getBoundingClientRect();
         const center = iconLeft - left + width / 2;
-        const distance = Math.abs(mouseX - center);
+        const distance = Math.abs(pointerX - center);
 
         const intensity = Math.exp(-(distance ** 2.5) / 30000);
 
@@ -51,31 +51,68 @@ const Dock = () => {
           y: -15 * intensity,
           duration: 0.2,
           ease: "power1.out",
+          overwrite: "auto",
         });
       });
     };
 
-    const handleMouseMove = (e) => {
+    const resetIcons = () => {
+      gsap.to(getIcons(), {
+        scale: 1,
+        y: 0,
+        duration: 0.3,
+        ease: "power1.out",
+        overwrite: "auto",
+      });
+    };
+
+    // Desktop mouse interaction
+    const handlePointerMove = (e) => {
+      if (e.pointerType !== "mouse") return;
+
       const { left } = dock.getBoundingClientRect();
       animateIcons(e.clientX - left);
     };
 
-    const resetIcons = () =>
-      icons.forEach((icon) =>
-        gsap.to(icon, {
-          scale: 1,
-          y: 0,
-          duration: 0.3,
-          ease: "power1.out",
-        }),
-      );
+    // Mobile and tablet press interaction
+    const handlePointerDown = (e) => {
+      if (e.pointerType === "mouse") return;
 
-    dock.addEventListener("mousemove", handleMouseMove);
-    dock.addEventListener("mouseleave", resetIcons);
+      const icon = e.target.closest(".dock-icon");
+
+      if (!icon || icon.disabled) return;
+
+      gsap.to(icon, {
+        scale: 1.25,
+        y: -15,
+        duration: 0.15,
+        ease: "power1.out",
+        overwrite: "auto",
+      });
+    };
+
+    const handlePointerUp = (e) => {
+      if (e.pointerType !== "mouse") {
+        resetIcons();
+      }
+    };
+
+    dock.addEventListener("pointermove", handlePointerMove);
+    dock.addEventListener("pointerleave", resetIcons);
+    dock.addEventListener("pointerdown", handlePointerDown);
+    window.addEventListener("pointerup", handlePointerUp);
+    window.addEventListener("pointercancel", resetIcons);
+    window.addEventListener("blur", resetIcons);
 
     return () => {
-      dock.removeEventListener("mousemove", handleMouseMove);
-      dock.removeEventListener("mouseleave", resetIcons);
+      dock.removeEventListener("pointermove", handlePointerMove);
+      dock.removeEventListener("pointerleave", resetIcons);
+      dock.removeEventListener("pointerdown", handlePointerDown);
+      window.removeEventListener("pointerup", handlePointerUp);
+      window.removeEventListener("pointercancel", resetIcons);
+      window.removeEventListener("blur", resetIcons);
+
+      gsap.killTweensOf(getIcons());
     };
   }, []);
 
@@ -125,7 +162,11 @@ const Dock = () => {
 
   return (
     <section id="dock">
-      <div ref={dockRef} className="dock-container" style={{ "--dock-count": filteredDockApps.length }}>
+      <div
+        ref={dockRef}
+        className="dock-container"
+        style={{ "--dock-count": filteredDockApps.length }}
+      >
         {filteredDockApps.map(({ id, name, icon, canOpen, action, link }) => (
           <div key={id} className="relative flex justify-center">
             <button
