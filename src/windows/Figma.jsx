@@ -11,6 +11,7 @@ import PrismProject from "./PrismProject";
 import AuraProject from "./AuraProject";
 import FormaProject from "./FormaProject";
 import VectorProject from "./VectorProject";
+import RelayProject from "./RelayProject";
 
 const ALL = "All files";
 const categories = [...new Set(figmaProjects.map((project) => project.category))];
@@ -105,7 +106,9 @@ function Figma() {
       </div>
 
       {activeProject ? (
-        activeProject.id === "prism" ? (
+        activeProject.id === "relay" ? (
+          <RelayProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
+        ) : activeProject.id === "prism" ? (
           <PrismProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
         ) : activeProject.id === "synapse" ? (
           <SynapseProject project={activeProject} onBack={() => setActiveProject(null)} isOpen={isOpen} />
@@ -151,7 +154,7 @@ function Figma() {
           <div className="figma-content-top">
             <div>
               <h3 ref={headingRef} tabIndex={-1}>Design projects</h3>
-              <p>Explore six independent project concepts, Figma source files and interactive demos.</p>
+              <p>Explore original design and engineering projects, Figma source files and interactive demos.</p>
             </div>
             <div className="figma-search">
               <Search size={17} strokeWidth={1.7} aria-hidden="true" />

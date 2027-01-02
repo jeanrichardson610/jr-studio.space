@@ -1,4 +1,5 @@
 import { resumes } from "./career.js";
+import { relayProject } from "./figmaProjects.js";
 
 const navLinks = [
   {
@@ -551,53 +552,64 @@ const WORK_LOCATION = {
       ],
     },
 
-    // ▶ Project 6 Three Worlds Dashboard
+    // ▶ Project 6 Relay — Visual Automation Studio
     {
       id: 9,
-      name: "Three Worlds Dashboard",
+      name: "Relay",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-40 right-5",
-      windowPosition: "top-[64vh] right-11",
+      windowPosition: "top-[64vh] right-22",
       children: [
         {
           id: 1,
-          name: "Three Worlds Dashboard.txt",
+          name: "Relay.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
-          position: "top-5 left-10",
+          position: "top-5 left-5",
+          subtitle: "Relay — Visual Automation Studio",
           description: [
-            "Three Worlds is a multi-dashboard application that lets users switch between three fully-realized experiences — a banking dashboard, an anime discovery dashboard, and a weather dashboard — through a single animated sidebar shell.",
-            "Three Worlds focuses on proving that one shared architecture can hold genuinely different data domains without feeling generic: real API data throughout (AniList for anime, Open-Meteo and RainViewer for weather), a seeded deterministic generator standing in for banking data, and GSAP-driven FLIP transitions that carry shared elements smoothly between dashboards. Canvas-based weather particles react to real weather codes, and the banking view supports PDF statement generation alongside the standard dashboard features.",
+            "Relay is an independent design-to-code project that makes workflow automation approachable. Users create, configure, connect, validate and simulate workflows without writing code, then inspect individual step results to understand why a branch ran or where an error occurred.",
+            "Built in React 19 and TypeScript with React Flow, Zustand, Zod and a Figma-derived design system, Relay combines editable node graphs, a keyboard-friendly Steps view, local execution, revision-aware run history, undo/redo, JSON import/export, workspace recovery and light/dark themes. Eight node types demonstrate triggers, logic, data transformation and simulated actions. All automation runs locally with sample data; no external services or production credentials are required.",
+            "The implemented experience was verified with 65 unit and integration tests, 30 release checks across Chromium, Firefox and WebKit, and 24 automated accessibility scans with no detected violations. These are targeted QA results, not a claim of full WCAG conformance.",
           ],
         },
         {
           id: 2,
-          name: "ThreeWorldsDashboard.com",
+          name: "Relay.com",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://three-worlds.vercel.app/",
-          position: "top-60 left-20",
+          href: relayProject.demo,
+          position: "top-45 left-20",
         },
         {
           id: 4,
-          name: "ThreeWorldsDashboard.png",
+          name: "Relay.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
-          position: "top-15 right-30",
-          imageUrl: "/images/three-worlds-dashboard.png",
+          position: "top-5 right-5",
+          imageUrl: relayProject.image,
         },
         {
           id: 5,
-          name: "ThreeWorldsDashboard.github",
+          name: "Relay.github",
           icon: "/images/plain.png",
           kind: "file",
           fileType: "fig",
-          href: "https://github.com/jeanrichardson610/Three-Worlds",
-          position: "top-60 right-20",
+          href: relayProject.github,
+          position: "top-45 right-20",
+        },
+        {
+          id: 6,
+          name: "Relay.fig",
+          icon: "/images/figma-logo.webp",
+          kind: "file",
+          fileType: "fig",
+          href: relayProject.url,
+          position: "top-5 left-52",
         },
       ],
     },
@@ -619,7 +631,7 @@ const WORK_LOCATION = {
           position: "top-5 left-10",
           description: [
             "Hello! Welcome to my portfolio. This is a fully interactive, MacOS-style experience built in React and TypeScript. You can click on the icons in the Dock to open different windows, explore my projects, read about me, and even listen to some music while you browse.",
-            "Start with Figma projects on the welcome screen or the Figma icon in the Dock. All six independent design projects include original Figma file links, case studies and working demos. The Résumés window offers a master resume and four role-specific PDFs.",
+            "Start with Figma projects on the welcome screen or the Figma icon in the Dock. All seven independent design and engineering projects include original Figma file links, case studies and working demos. The Résumés window offers a master resume and four role-specific PDFs.",
             "If you prefer a conventional portfolio, select Recruiter view on the welcome screen. It gives you direct links to projects, resumes and contact details without opening desktop windows. The Finder retains my earlier work, GitHub links and project descriptions.",
             "Feel free to click around and explore! If you have any questions or want to get in touch, you can find my contact information in the Contact window. Enjoy your visit!",
             "Fun fact! The moon symbol at the top right is the dark and light mode toggle. The background will change as well as fonts and window colors. You can also click on the music icon in the Dock and top right to open the music player and listen to some lofi music while you explore. You can also click on the trash icon in the Dock to see some fun images I've added there.",
@@ -666,7 +678,7 @@ const ABOUT_LOCATION = {
       description: [
         "I'm Jean, a Phoenix-based UI/UX designer with 4+ years of professional experience designing accessible, responsive digital products and maintaining scalable design systems.",
         "At Dynata, I use Figma Auto Layout, components, variants, variables, shared libraries and interactive prototyping to design consistent product interfaces. I partner with product, engineering and QA teams on workflow design and accessibility remediation.",
-        "My independent portfolio demonstrates product design, native Figma systems and interactive frontend implementation across six concepts: Prism–Spatia, Nexus, Synapse, Aura, Forma and Vector. I also manage the live Keep It Katelin photography website.",
+        "My independent portfolio demonstrates product design, native Figma systems and interactive frontend implementation across seven concepts: Relay, Prism–Spatia, Nexus, Synapse, Aura, Forma and Vector. I also manage the live Keep It Katelin photography website.",
         "I am interested in Product Designer, Design Systems Designer, Design Engineer / Design Technologist and UI/UX Designer opportunities. I enjoy turning complex product requirements into clear, functional interfaces.",
       ],
     },

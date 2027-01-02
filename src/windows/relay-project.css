@@ -1,0 +1,16 @@
+/* Relay case study inherits the existing Figma portfolio shell. */
+#figma .relay-study-hero{background:#13162a;border-color:#353759}
+#figma .relay-study-hero .nexus-eyebrow{color:#bdb7fa}
+#figma .relay-study-hero .nexus-hero-tagline{color:#e7e4ff}
+#figma .relay-project .nexus-primary{color:#242052;background:#c9c2ff;border-color:#c9c2ff}
+#figma .relay-project .nexus-primary:hover{background:#e0dcff}
+#figma .relay-evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+#figma .relay-evidence figure,#figma .relay-responsive figure{min-width:0;overflow:hidden;background:var(--fg-panel);border:1px solid var(--fg-border);border-radius:11px}
+#figma .relay-evidence img,#figma .relay-responsive img{display:block;width:100%;height:auto}
+#figma .relay-evidence figcaption,#figma .relay-responsive figcaption{padding:10px 12px;font-size:11px;line-height:1.5;color:var(--fg-muted)}
+#figma .relay-responsive{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,220px);align-items:center;gap:24px}
+#figma .relay-responsive p+p{margin-top:10px}
+@media(max-width:650px){
+ #figma .relay-evidence,#figma .relay-responsive{grid-template-columns:1fr}
+ #figma .relay-responsive figure{width:min(100%,270px);margin:0 auto}
+}

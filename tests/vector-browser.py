@@ -101,7 +101,7 @@ with sync_playwright() as pw:
     # Gallery integration like other projects; local iframe avoids external embedding.
     p.set_viewport_size({'width':1440,'height':960});p.goto(BASE+'/')
     p.locator('#dock [data-app-id="figma"]').click();heading(p,'Design projects')
-    expect(p.locator('.figma-project-card')).to_have_count(6)
+    expect(p.locator('.figma-project-card')).to_have_count(7)
     for name in ('Prism Design System','NEXUS','Synapse','Aura','FORMA','VECTOR'):
         expect(p.get_by_role('heading',name=name,exact=True)).to_be_visible()
     p.get_by_role('searchbox',name='Search design files').fill('vector')
@@ -118,8 +118,8 @@ with sync_playwright() as pw:
     heading(f,'Prepare route');expect(p.get_by_role('link',name='Open in new tab')).to_have_attribute('href','/vector.html')
     stage(f,'Review route on phone');click(f.get_by_role('region',name='Mobile companion'),'Send to vehicle');heading(f,'Synchronized')
     p.screenshot(path=str(OUT/'embedded.png'));click(p,'Case study');expect(p.locator('iframe[title="Vector interactive cockpit simulator"]')).to_have_count(0)
-    click(p,'All projects');p.get_by_role('searchbox',name='Search design files').fill('');expect(p.locator('.figma-project-card')).to_have_count(6)
-    print('PASS six-project gallery, search, all 13 Figma boards, live embedded simulator and return')
+    click(p,'All projects');p.get_by_role('searchbox',name='Search design files').fill('');expect(p.locator('.figma-project-card')).to_have_count(7)
+    print('PASS seven-project gallery, search, all 13 Figma boards, live embedded simulator and return')
     for width in (390,):
         p.set_viewport_size({'width':width,'height':844});p.goto(BASE+'/');p.locator('#dock [data-app-id="figma"]').click();heading(p,'Design projects');click(p,'View VECTOR case study');click(p,'Live experience')
         heading(f,'Prepare route');assert f.locator('html').evaluate('e=>e.scrollWidth<=e.clientWidth+1')

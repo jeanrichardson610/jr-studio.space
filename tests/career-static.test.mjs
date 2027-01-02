@@ -23,15 +23,20 @@ test("five unique public PDF resumes plus a compatible updated legacy URL", () =
     fs.readFileSync(path.join(root,"public",resumes[0].href.slice(1)))
   );
 });
-test("all six native Figma URLs and preview assets are distinct and available in source", () => {
-  assert.equal(figmaProjects.length, 6);
-  assert.equal(new Set(figmaProjects.map((project) => project.id)).size, 6);
-  assert.equal(new Set(figmaProjects.map((project) => project.url)).size, 6);
+test("all seven native Figma URLs and preview assets are distinct and available in source", () => {
+  assert.equal(figmaProjects.length, 7);
+  assert.equal(new Set(figmaProjects.map((project) => project.id)).size, 7);
+  assert.equal(new Set(figmaProjects.map((project) => project.url)).size, 7);
   for (const project of figmaProjects) {
     assert.match(project.url, /^https:\/\/www\.figma\.com\/design\//);
     assert.ok(project.caseStudy);
     assert.ok(fs.existsSync(path.join(root, "public", project.image.slice(1))));
-    const demo = project.demo.slice(1);
-    assert.ok(fs.existsSync(path.join(root, demo)) || fs.existsSync(path.join(root,"public",demo)), project.demo);
+    if (project.id === "relay") {
+      assert.equal(project.demo, "https://relay-blond-delta.vercel.app/");
+      assert.equal(project.github, "https://github.com/jeanrichardson610/relay");
+    } else {
+      const demo = project.demo.slice(1);
+      assert.ok(fs.existsSync(path.join(root, demo)) || fs.existsSync(path.join(root,"public",demo)), project.demo);
+    }
   }
 });

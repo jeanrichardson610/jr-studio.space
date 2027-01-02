@@ -22,6 +22,16 @@ A modern, interactive portfolio website built with **React**, inspired by the ma
 
 ---
 
+## Selected design-to-code work
+
+**Relay — Visual Automation Studio** is a functional React and TypeScript workflow editor with graph validation, local simulation, revision-aware run inspection, and accessible non-drag editing. Explore the Relay folder in Finder or the design library and recruiter view.
+
+- [Live Relay application](https://relay-blond-delta.vercel.app/)
+- [GitHub source](https://github.com/jeanrichardson610/relay)
+- [Native Figma design](https://www.figma.com/design/zinnjfgGfsigPM3ygMfRWT)
+
+---
+
 ## ✨ Core Features
 
 - **macOS-Inspired UI** — Authentic window controls, draggable dock, and animations  

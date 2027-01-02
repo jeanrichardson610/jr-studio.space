@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright, expect
 BASE = os.getenv("CAREER_BASE_URL", "http://127.0.0.1:4184")
 OUT = Path(os.getenv("CAREER_QA_DIR", "/tmp/jr-career-qa"))
 OUT.mkdir(parents=True, exist_ok=True)
-PROJECTS = ["prism", "nexus", "synapse", "aura", "forma", "vector"]
+PROJECTS = ["prism", "nexus", "synapse", "aura", "forma", "vector", "relay"]
 RESUMES = {"master": 2, "product": 1, "systems": 1, "engineering": 1, "uiux": 1}
 
 with sync_playwright() as pw:
@@ -25,9 +25,9 @@ with sync_playwright() as pw:
     expect(desktop.get_by_role("button", name="Figma projects", exact=True)).to_be_visible()
     desktop.screenshot(path=str(OUT / "desktop.png"))
     desktop.get_by_role("button", name="Figma projects", exact=True).click()
-    expect(desktop.locator("#figma .figma-project-card")).to_have_count(6)
+    expect(desktop.locator("#figma .figma-project-card")).to_have_count(7)
     expect(desktop.locator("#figma .figma-project-card").first).to_be_visible()
-    expect(desktop.locator("#figma .figma-file-link")).to_have_count(6)
+    expect(desktop.locator("#figma .figma-file-link")).to_have_count(7)
     for link in desktop.locator("#figma .figma-file-link").all():
         assert link.get_attribute("href").startswith("https://www.figma.com/design/")
         assert link.get_attribute("target") == "_blank"
@@ -35,8 +35,8 @@ with sync_playwright() as pw:
     desktop.locator("#figma .nexus-card-open").first.click()
     expect(desktop.get_by_role("button", name="All projects", exact=True)).to_be_visible()
     desktop.get_by_role("button", name="All projects", exact=True).click()
-    expect(desktop.locator("#figma .figma-project-card")).to_have_count(6)
-    print("PASS Desktop Figma entry, six direct source links, case study and back navigation")
+    expect(desktop.locator("#figma .figma-project-card")).to_have_count(7)
+    print("PASS Desktop Figma entry, seven direct source links, case study and back navigation")
 
     desktop.goto(BASE + "/?view=resume")
     expect(desktop.locator("#resume")).to_be_visible()
@@ -58,29 +58,33 @@ with sync_playwright() as pw:
         desktop.goto(BASE + "/?project=" + key)
         expect(desktop.get_by_role("button", name="All projects", exact=True)).to_be_visible(timeout=10000)
         expect(desktop.locator("#figma .nexus-hero h3")).to_be_visible()
-    print("PASS All six direct case-study links")
+    print("PASS All seven direct case-study links")
 
     desktop.goto(BASE + "/recruiter.html")
     expect(desktop.get_by_role("heading", name="Selected Figma projects")).to_be_visible()
-    expect(desktop.locator(".project-card")).to_have_count(6)
+    expect(desktop.locator(".project-card")).to_have_count(7)
     expect(desktop.locator(".resume-list article")).to_have_count(5)
     for image in desktop.locator(".project-cover img").all():
         image.scroll_into_view_if_needed()
         image.evaluate("img => img.decode()")
         assert image.evaluate("img => img.complete && img.naturalWidth > 0")
     for link in desktop.locator(".project-actions a[aria-label*='live demo']").all():
-        result = context.request.get(BASE + link.get_attribute("href"))
-        assert result.ok and "text/html" in result.headers["content-type"]
+        href = link.get_attribute("href")
+        if href.startswith("https://"):
+            assert href == "https://relay-blond-delta.vercel.app/"
+        else:
+            result = context.request.get(BASE + href)
+            assert result.ok and "text/html" in result.headers["content-type"]
     desktop.evaluate("window.scrollTo(0, 0)")
     desktop.screenshot(path=str(OUT / "recruiter-desktop.png"), full_page=True)
-    print("PASS Recruiter view, six real thumbnails and six live demo route responses")
+    print("PASS Recruiter view, seven real thumbnails and all local demo routes")
     assert desktop.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
 
     mobile = browser.new_page(viewport={"width":390,"height":844}, device_scale_factor=1)
     mobile.route("**/*", lambda route: route.continue_() if route.request.url.startswith(BASE) else route.abort())
     mobile.on("pageerror", lambda error: errors.append(str(error)))
     mobile.goto(BASE + "/recruiter.html")
-    expect(mobile.locator(".project-card")).to_have_count(6)
+    expect(mobile.locator(".project-card")).to_have_count(7)
     assert mobile.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1")
     mobile.screenshot(path=str(OUT / "recruiter-mobile.png"), full_page=True)
     mobile.goto(BASE)

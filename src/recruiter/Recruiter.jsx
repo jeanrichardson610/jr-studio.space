@@ -24,6 +24,7 @@ function ProjectCard({ project }) {
           <a href={`/?project=${project.id}`} className="case-study">Case study <ArrowUpRight size={15} aria-hidden="true" /></a>
           <OutLink href={project.url} aria-label={`Open ${project.title} native Figma file (new tab)`}>Figma file</OutLink>
           {project.prototype && <OutLink href={project.prototype} aria-label={`Open ${project.title} prototype (new tab)`}>Prototype</OutLink>}
+          {project.github && <OutLink href={project.github} aria-label={`Open ${project.title} GitHub source (new tab)`}>GitHub</OutLink>}
           <OutLink href={project.demo} aria-label={`Open ${project.title} live demo (new tab)`}>Live demo</OutLink>
         </div>
       </div>
@@ -75,7 +76,7 @@ export default function Recruiter() {
           <div className="section-heading">
             <div>
               <h2 id="projects-title">Selected Figma projects</h2>
-              <p>Six independent concepts. Explore the native files, design decisions and working demonstrations.</p>
+              <p>Explore independent design and engineering projects, native Figma files and functional demonstrations.</p>
             </div>
             <a className="inline-link" href="/?view=figma"><Layers3 size={17} aria-hidden="true" /> Open design library <ArrowUpRight size={15} aria-hidden="true" /></a>
           </div>

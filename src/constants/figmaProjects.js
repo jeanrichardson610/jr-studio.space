@@ -1,5 +1,22 @@
+// Shared by the Finder, Figma library, case study and recruiter view.
+export const relayProject = {
+  id: "relay",
+  title: "Relay",
+  subtitle: "Visual automation studio · Design engineering",
+  category: "Design engineering",
+  description: "Build connected workflows, validate branching logic and inspect actual local simulation results in a functional React application.",
+  image: "/images/relay.png",
+  imageAlt: "Relay workflow editor with an eight-node customer-request triage graph, node catalog and condition inspector.",
+  url: "https://www.figma.com/design/zinnjfgGfsigPM3ygMfRWT",
+  demo: "https://relay-blond-delta.vercel.app/",
+  github: "https://github.com/jeanrichardson610/relay",
+  caseStudy: true,
+  tags: ["97 Figma variables", "8 node types", "React + TypeScript"],
+};
+
 // Add a project here to populate the Figma gallery. Categories and counts are derived.
 export const figmaProjects = [
+  relayProject,
   {
     id: "prism",
     title: "Prism Design System",
